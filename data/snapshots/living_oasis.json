@@ -1,0 +1,914 @@
+{
+  "key": "living_oasis",
+  "captured_at": "2026-12-18T20:35:02+09:00",
+  "source_url": "https://www.oasis.co.kr/product/list?categoryId=218&page=1&sort=priority&direction=desc&rows=60",
+  "payload": {
+    "category": "living",
+    "label": "생필품",
+    "category_id": "218",
+    "rating_scale": 5.0,
+    "updated_at": null,
+    "products": [
+      {
+        "rank": 1,
+        "name": "[말콤] 손드베일 퍼퓸 핸드크림 20ml 3종_택1",
+        "brand": null,
+        "price": 5520,
+        "original_price": 10000,
+        "discount_rate": 44,
+        "rating": 4.8,
+        "review_count": 19,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/136575?categoryId=218",
+        "description": "가방안에 쏙 간편한 미니사이즈"
+      },
+      {
+        "rank": 2,
+        "name": "[입점특가] 이탈리아 핸드메이드 웍 28cm (3.8L) (루체티 K360 시그니처)",
+        "brand": null,
+        "price": 59925,
+        "original_price": 190000,
+        "discount_rate": 68,
+        "rating": 5.0,
+        "review_count": 12,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/139904?categoryId=218",
+        "description": "분리형 천연 너도밤나무 핸들과 6.5mm 다이캐스팅 바디, 열전도가 뛰어난 이탈리아 핸드메이드 웍"
+      },
+      {
+        "rank": 3,
+        "name": "숨쉬는 무연마 스텐 김치통 직사각 3L",
+        "brand": null,
+        "price": 19680,
+        "original_price": 35200,
+        "discount_rate": 44,
+        "rating": 5.0,
+        "review_count": 18,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/134946?categoryId=218",
+        "description": "발효특화 숨밸브로 김치를 더 아삭하고 맛있게!"
+      },
+      {
+        "rank": 4,
+        "name": "몽뜨허브 진액페이스오일 30ml (1개입)",
+        "brand": null,
+        "price": 31920,
+        "original_price": 45800,
+        "discount_rate": 30,
+        "rating": 4.9,
+        "review_count": 12,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/133952?categoryId=218",
+        "description": "속건조해결, 끈적임 없이 가벼운 페이셜 오일"
+      },
+      {
+        "rank": 5,
+        "name": "[신상특가] 기능성 탈모완화샴푸 연우랩 500ml",
+        "brand": null,
+        "price": 26320,
+        "original_price": 49900,
+        "discount_rate": 47,
+        "rating": 5.0,
+        "review_count": 43,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/134039?categoryId=218",
+        "description": "식약처 심사 기능성 탈모 증상 완화 샴푸"
+      },
+      {
+        "rank": 6,
+        "name": "[입고특가] 소프트 미용티슈 먼지없는 각티슈 대용량 250매 3개입 (3개입 X 1개)",
+        "brand": null,
+        "price": 4720,
+        "original_price": 6900,
+        "discount_rate": 31,
+        "rating": 4.9,
+        "review_count": 116,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/131640?categoryId=218",
+        "description": "안전한 원료, 부드로운 촉감, 넉넉한 용량"
+      },
+      {
+        "rank": 7,
+        "name": "켄트 키즈 초극세모 칫솔세트 (4입)",
+        "brand": null,
+        "price": 13440,
+        "original_price": 17800,
+        "discount_rate": 24,
+        "rating": 5.0,
+        "review_count": 24,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/130093?categoryId=218",
+        "description": "초극세모+라운드모 설계 및 콤팩트한 사이즈"
+      },
+      {
+        "rank": 8,
+        "name": "잇퓨 히알루로닉 카테킨 수딩 패드 70매",
+        "brand": null,
+        "price": 13520,
+        "original_price": 25000,
+        "discount_rate": 45,
+        "rating": 5.0,
+        "review_count": 41,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/129792?categoryId=218",
+        "description": "[열감·붓기 급속진정] 잇퓨 히알루로닉 카테킨 수딩 패드로 3분 만에 쿨링 리프레시!"
+      },
+      {
+        "rank": 9,
+        "name": "켄트 시그니처 블랙 초극세모 칫솔 (5입)",
+        "brand": null,
+        "price": 16000,
+        "original_price": 28000,
+        "discount_rate": 42,
+        "rating": 4.9,
+        "review_count": 22,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/129374?categoryId=218",
+        "description": "트리플팁 초극세모 10,000모의 부드럽고 확실한 세정력"
+      },
+      {
+        "rank": 10,
+        "name": "켄트 크리스탈 콤팩트 초극세모 칫솔 (5입)",
+        "brand": null,
+        "price": 16000,
+        "original_price": 28000,
+        "discount_rate": 42,
+        "rating": 4.9,
+        "review_count": 25,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/129373?categoryId=218",
+        "description": "초극세모+라운드모 설계 및 콤팩트한 사이즈"
+      },
+      {
+        "rank": 11,
+        "name": "[특가] 켄트 사파이어 초극세모 칫솔 (5입,색상랜덤)",
+        "brand": null,
+        "price": 16000,
+        "original_price": 28000,
+        "discount_rate": 42,
+        "rating": 4.9,
+        "review_count": 92,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/129370?categoryId=218",
+        "description": "트리플팁 초극세모 10,000모의 부드럽고 확실한 세정력"
+      },
+      {
+        "rank": 12,
+        "name": "비건 상품 [유기자차/자연유래]퓨어멜로우 티트리 시카 에센스 선크림 50g (SPF 50+, PA++++)",
+        "brand": null,
+        "price": 6320,
+        "original_price": 12900,
+        "discount_rate": 51,
+        "rating": 4.8,
+        "review_count": 35,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128385?categoryId=218",
+        "description": "퓨어멜로우 티트리 시카 에센스 선크림 50g (SPF 50+, PA++++)"
+      },
+      {
+        "rank": 13,
+        "name": "리더스 비타토닝 스킨리뉴얼 마스크 10매",
+        "brand": null,
+        "price": 6860,
+        "original_price": 30000,
+        "discount_rate": 77,
+        "rating": 4.6,
+        "review_count": 9,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128153?categoryId=218",
+        "description": "어둡고 칙칙한 피부를 위한 생기 활력 마스크"
+      },
+      {
+        "rank": 14,
+        "name": "리더스 수분 진정 티트리 릴랙싱 스킨 리뉴얼 마스크 25ml 10매",
+        "brand": null,
+        "price": 8750,
+        "original_price": 30000,
+        "discount_rate": 70,
+        "rating": 4.5,
+        "review_count": 8,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128152?categoryId=218",
+        "description": "산뜻한 티트리 에너지 수분 진정 마스크"
+      },
+      {
+        "rank": 15,
+        "name": "[10%쿠폰] 리더스 수분 폭탄 알로에 수딩 스킨 리뉴얼 마스크 25ml 10매",
+        "brand": null,
+        "price": 7070,
+        "original_price": 30000,
+        "discount_rate": 76,
+        "rating": 4.9,
+        "review_count": 15,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128151?categoryId=218",
+        "description": "자극받은 피부를 위한 하이드레이팅 마스크"
+      },
+      {
+        "rank": 16,
+        "name": "[ONLY 오아시스] 넥 데콜테 리프트 크림 30ml (1개)",
+        "brand": null,
+        "price": 3420,
+        "original_price": 12000,
+        "discount_rate": 71,
+        "rating": 4.9,
+        "review_count": 350,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125267?categoryId=218",
+        "description": "오직 오아시스에서만 판매하는 스킨 케어 균일가 라인! 넥 데콜테 피부를 위한 집중 탄력 크림.숨길 수 없는 나이테, 목 주름 고민은 이제 그만! 넥 & 데콜테 전용 크림으로 꼼꼼하게 채우는 탄력 에너지를 느껴보세요."
+      },
+      {
+        "rank": 17,
+        "name": "리더스 PDRN+ 2% 인텐시브 리페어 풋크림 50g",
+        "brand": null,
+        "price": 5250,
+        "original_price": 20000,
+        "discount_rate": 73,
+        "rating": 4.9,
+        "review_count": 14,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/127000?categoryId=218",
+        "description": "고순도 고효능 풋 집중크"
+      },
+      {
+        "rank": 18,
+        "name": "리더스 PDRN+리쥬브네이트 모공 탄력 광채 겔 마스크 5매",
+        "brand": null,
+        "price": 13020,
+        "original_price": 25000,
+        "discount_rate": 47,
+        "rating": 4.9,
+        "review_count": 33,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/126998?categoryId=218",
+        "description": "속부터 빛나는 탄력공"
+      },
+      {
+        "rank": 19,
+        "name": "리더스 피부 부스팅 콜라겐 인핸서 스킨 리뉴얼 마스크 25ml 10매",
+        "brand": null,
+        "price": 7140,
+        "original_price": 30000,
+        "discount_rate": 76,
+        "rating": 4.8,
+        "review_count": 34,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/126997?categoryId=218",
+        "description": "유연감과 수분을 촘촘하게 윤기영양 마스크"
+      },
+      {
+        "rank": 20,
+        "name": "몽뜨허브 진액토너패드 2pads x 10개",
+        "brand": null,
+        "price": 9200,
+        "original_price": 15800,
+        "discount_rate": 41,
+        "rating": 5.0,
+        "review_count": 6,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/126987?categoryId=218",
+        "description": "피부 응급 진정패드, 붉고 예민한 피부"
+      },
+      {
+        "rank": 21,
+        "name": "몽뜨허브 진액토너패드 70pads",
+        "brand": null,
+        "price": 25520,
+        "original_price": 35800,
+        "discount_rate": 28,
+        "rating": 5.0,
+        "review_count": 54,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/126986?categoryId=218",
+        "description": "피부 응급 진정패드, 붉고 예민한 피부"
+      },
+      {
+        "rank": 22,
+        "name": "몽뜨허브 진액크림 80ml",
+        "brand": null,
+        "price": 31120,
+        "original_price": 42800,
+        "discount_rate": 27,
+        "rating": 5.0,
+        "review_count": 64,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/126985?categoryId=218",
+        "description": "속건조, 지친 피부에 고영양 한방크림"
+      },
+      {
+        "rank": 23,
+        "name": "리더스 PDRN 0.5% 앰플 안개분사 미스트 100ml",
+        "brand": null,
+        "price": 5530,
+        "original_price": 11000,
+        "discount_rate": 49,
+        "rating": 4.8,
+        "review_count": 39,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125676?categoryId=218",
+        "description": "언제 어디서나 윤광 보습 앰플미스트"
+      },
+      {
+        "rank": 24,
+        "name": "[ONLY 오아시스] 아이 페이스 링클 크림 30ml (1개)",
+        "brand": null,
+        "price": 3420,
+        "original_price": 12000,
+        "discount_rate": 71,
+        "rating": 4.9,
+        "review_count": 461,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125270?categoryId=218",
+        "description": "오직 오아시스에서만 판매하는 스킨 케어 균일가 라인! 눈가,입가부터 얼굴 전체의 주름 관리를 도와주는 크림"
+      },
+      {
+        "rank": 25,
+        "name": "[ONLY 오아시스] 스팟 리페어 크림 30ml (1개)",
+        "brand": null,
+        "price": 3150,
+        "original_price": 12000,
+        "discount_rate": 73,
+        "rating": 4.9,
+        "review_count": 187,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125278?categoryId=218",
+        "description": "오직 오아시스에서만 판매하는 스킨 케어 균일가 라인! 붉은기, 트러블로 고민되는 부위에 사용하는 스팟 크림"
+      },
+      {
+        "rank": 26,
+        "name": "[모공순삭/요철박멸] 잇퓨 스킨 리밸런싱 순율 앰플 50ml",
+        "brand": null,
+        "price": 17520,
+        "original_price": 24000,
+        "discount_rate": 27,
+        "rating": 4.9,
+        "review_count": 63,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125616?categoryId=218",
+        "description": "무너진 피부 컨디션, 이제 순율로 되돌릴 시간입니다. 들뜨고 예민한 피부? 기초의 중심부터 바로잡아야 진짜 피부가 살아나요."
+      },
+      {
+        "rank": 27,
+        "name": "[딥클렌징/노폐물제거] 잇퓨 사해바다 딥 포어 클렌저 120ml",
+        "brand": null,
+        "price": 10800,
+        "original_price": 20000,
+        "discount_rate": 46,
+        "rating": 4.9,
+        "review_count": 65,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125641?categoryId=218",
+        "description": "모공 속 꽉 찬 노폐물, 사해바다의 강력한 흡착력으로 뿌리까지 비우세요. 클렌징만 했을 뿐인데, 샵에서 관리받은 듯 매끈해지는 피부 결의 비밀."
+      },
+      {
+        "rank": 28,
+        "name": "[히알루론산] 잇퓨 히알루로닉 레이어 수딩 앰플 50ml",
+        "brand": null,
+        "price": 13520,
+        "original_price": 24000,
+        "discount_rate": 43,
+        "rating": 4.9,
+        "review_count": 57,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125628?categoryId=218",
+        "description": "마치 수분 팩을 한 듯, 바르는 순간 느껴지는 압도적인 쿨링 진정. 건조함으로 갈라진 피부 틈새, 히알루론산 레이어로 빈틈없이 메우세요."
+      },
+      {
+        "rank": 29,
+        "name": "[백옥광채토너] 잇퓨 하이드레이팅 나이아신 글로우 토너 300ml",
+        "brand": null,
+        "price": 13200,
+        "original_price": 24000,
+        "discount_rate": 45,
+        "rating": 4.9,
+        "review_count": 54,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125633?categoryId=218",
+        "description": "바르는 순간 조명 켠 듯, 투명하게 차오르는 속광의 힘. 수분은 채우고 칙칙함은 비우고, 나이아신아마이드가 만드는 결의 차이. 푸석했던 어제의 피부는 잊으세요. 오늘부터 시작되는 수분 광채 루틴"
+      },
+      {
+        "rank": 30,
+        "name": "[물광피부/토너팩] 잇퓨 세범 밸런스 글로우 패드 60매",
+        "brand": null,
+        "price": 11920,
+        "original_price": 24000,
+        "discount_rate": 50,
+        "rating": 4.9,
+        "review_count": 43,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125644?categoryId=218",
+        "description": "기름광은 닦아내고 수분광만 남기다, 진정한 세범 밸런스의 시작. 번들거리는 피지 고민? 패드 한 장으로 매끈하게 결 정돈 끝! 지성 피부도 광채 포기하지 마세요. 속건조 잡고 겉은 보들하게."
+      },
+      {
+        "rank": 31,
+        "name": "저자극 한방 클렌징 오일 몽뜨허브 진액클렌징오일 150ml (1개입)",
+        "brand": null,
+        "price": 24800,
+        "original_price": 32800,
+        "discount_rate": 24,
+        "rating": 4.9,
+        "review_count": 15,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123327?categoryId=218",
+        "description": "눈가에 사용해도 자극없이 순하고 찐~한 한방성분이 피부를 진정시켜주는, 클렌징하는 순간에도 피부속까지 영양감이 느껴지는 프리미엄 클렌징 오일입."
+      },
+      {
+        "rank": 32,
+        "name": "열처리 위생 김밥발 (27x23cm)",
+        "brand": null,
+        "price": 2400,
+        "original_price": 4000,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 167,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/120384?categoryId=218",
+        "description": "위생 열처리로 완성한 깔끔이 김밥발"
+      },
+      {
+        "rank": 33,
+        "name": "[말콤] FAP 3중 보습케어 바디로션 480ml 4종_택1",
+        "brand": null,
+        "price": 11120,
+        "original_price": 20000,
+        "discount_rate": 44,
+        "rating": 4.9,
+        "review_count": 143,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/120675?categoryId=218",
+        "description": "말콤만의 3중 보습 시스템 가려움감소"
+      },
+      {
+        "rank": 34,
+        "name": "[잡티/색소침착/피부톤개선] 몽뜨허브 낫또팩 145g",
+        "brand": null,
+        "price": 21520,
+        "original_price": 29800,
+        "discount_rate": 27,
+        "rating": 4.8,
+        "review_count": 46,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/120479?categoryId=218",
+        "description": "피부톤을 맑게 정돈하고 묵은 각질과 노폐물을 순하게 케어해주는 클리어링 팩입니다. 발효콩 성분이 칙칙해진 피부를 환하게 개선해주는 데일리 각질케어 팩."
+      },
+      {
+        "rank": 35,
+        "name": "[진정/장벽강화] 몽뜨허브 케어에센스 100ml (1개입)",
+        "brand": null,
+        "price": 26320,
+        "original_price": 35800,
+        "discount_rate": 26,
+        "rating": 4.8,
+        "review_count": 11,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/120480?categoryId=218",
+        "description": "피부장벽 강화와 지치고 약해진 피부를 복구해주는 트러블케어전용제품, 중고등학생 및 성인의 심각한 여드름 개선에도 도움."
+      },
+      {
+        "rank": 36,
+        "name": "[재입고특가] 소프트 미니 미용티슈 대용량 250매 6개입 (6개입 X 1개)",
+        "brand": null,
+        "price": 6320,
+        "original_price": 8900,
+        "discount_rate": 28,
+        "rating": 4.9,
+        "review_count": 330,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/119063?categoryId=218",
+        "description": "안전한 원료, 부드로운 촉감, 넉넉한 용량"
+      },
+      {
+        "rank": 37,
+        "name": "[비염/콧물필수] 시카 모이스트 로션 보습 저자극 부드러운 코편한티슈 (60매 X 5개입 (1번들))",
+        "brand": null,
+        "price": 6280,
+        "original_price": 10500,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 132,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/119062?categoryId=218",
+        "description": "자극은 줄이고 촉촉함은 UP"
+      },
+      {
+        "rank": 38,
+        "name": "[겨울철피부보습] 정직한실험실 올리브 바디 크림 위드 패밀리 300ml",
+        "brand": null,
+        "price": 9200,
+        "original_price": 20000,
+        "discount_rate": 54,
+        "rating": 4.9,
+        "review_count": 98,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/118030?categoryId=218",
+        "description": "풍부한 영양감의 꾸덕한 크림 제형으로 건조한 겨울에도 피부를 촉촉하게 가꾸어 주는 고보습 바디 크림! 이름값 합니다. 정직한실험실이 찾아낸 올리브의 보습 황금비율"
+      },
+      {
+        "rank": 39,
+        "name": "100% 천연펄프 기름튐방지 종이커버*50매",
+        "brand": null,
+        "price": 7920,
+        "original_price": 16000,
+        "discount_rate": 50,
+        "rating": 5.0,
+        "review_count": 150,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/111284?categoryId=218",
+        "description": "주방에 튀는 기름을 안전하게 막아줄"
+      },
+      {
+        "rank": 40,
+        "name": "[재입고특가] 소프트마인드 코튼데이 화장지 30m*30롤 (1개)",
+        "brand": null,
+        "price": 11920,
+        "original_price": 15900,
+        "discount_rate": 25,
+        "rating": 4.9,
+        "review_count": 1399,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/109834?categoryId=218",
+        "description": "[단독]초특가로 만나는 고품질, 100% 천연펄프 3겹 엠보싱 깨끗한 화장지"
+      },
+      {
+        "rank": 41,
+        "name": "[겨울철행사] 간소 손모아때장갑 기획세트(1켤레+천연바디솝) (2세트)",
+        "brand": null,
+        "price": 12720,
+        "original_price": 26000,
+        "discount_rate": 51,
+        "rating": 4.9,
+        "review_count": 192,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/104939?categoryId=218",
+        "description": "[올리브영입점] 각질만 부드럽게 제거하는 자연섬유 인견 100%"
+      },
+      {
+        "rank": 42,
+        "name": "[순한성분/진정효과] 정직한실험실 알로에 수딩 젤 위드 패밀리 300ml (1개)",
+        "brand": null,
+        "price": 8240,
+        "original_price": 12000,
+        "discount_rate": 31,
+        "rating": 4.9,
+        "review_count": 185,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/105643?categoryId=218",
+        "description": "시원하고 촉촉한 사용감의 저자극 알로에 수딩 젤"
+      },
+      {
+        "rank": 43,
+        "name": "국산 새부리형 KF94 마스크 베이지 중형 (30매입/박스)",
+        "brand": null,
+        "price": 15120,
+        "original_price": 30000,
+        "discount_rate": 49,
+        "rating": 4.9,
+        "review_count": 150,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/105376?categoryId=218",
+        "description": "고효율 필터로 미세먼지 차단율을 높인"
+      },
+      {
+        "rank": 44,
+        "name": "욕실의여왕 다목적 생활 탈취제 (230g)(블랙체리/라벤더/코튼/아그노숲)",
+        "brand": null,
+        "price": 5520,
+        "original_price": 14900,
+        "discount_rate": 62,
+        "rating": 4.8,
+        "review_count": 361,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/102815?categoryId=218",
+        "description": "탈취가 필요한 곳 어디에서나"
+      },
+      {
+        "rank": 45,
+        "name": "프로쉬 울&섬세 세탁세제 (1.5L x 1개)",
+        "brand": null,
+        "price": 13520,
+        "original_price": 19900,
+        "discount_rate": 32,
+        "rating": 5.0,
+        "review_count": 187,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/101432?categoryId=218",
+        "description": "강력 3중 파워효소의 강력한 세척력 / 니트,캐시미어 등 민감한 섬유 세탁세제"
+      },
+      {
+        "rank": 46,
+        "name": "프로쉬 섬유유연제 알로에베라 750ml",
+        "brand": null,
+        "price": 5760,
+        "original_price": 10900,
+        "discount_rate": 47,
+        "rating": 4.9,
+        "review_count": 180,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/101435?categoryId=218",
+        "description": "정전기 감소 & 구김 방지 상쾌하고 은은한 알로에베라향 온가족 섬유유연제"
+      },
+      {
+        "rank": 47,
+        "name": "정직한실험실 코튼 버블 클렌저 위드 패밀리 290ml (1개)",
+        "brand": null,
+        "price": 10000,
+        "original_price": 18500,
+        "discount_rate": 45,
+        "rating": 4.9,
+        "review_count": 223,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/101367?categoryId=218",
+        "description": "아침 세안에도 사용가능한 저자극 보습 클렌저"
+      },
+      {
+        "rank": 48,
+        "name": "정직한실험실 코튼 마일드 수분 로션 위드 패밀리 300ml (1개)",
+        "brand": null,
+        "price": 10000,
+        "original_price": 17000,
+        "discount_rate": 41,
+        "rating": 4.9,
+        "review_count": 241,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/101359?categoryId=218",
+        "description": "히알루론산 5종 함유, 약산성으로 순한 온가족이 사용하는 수분로션, 아이부터 어른까지, 피부가 먼저 알아채는 순함. 코튼의 부드러움을 그대로 담았습니다. 얼굴부터 바디까지 이 한 병으로 끝내세요. 가성비 끝판왕, 정직한실험실의 코튼 로션."
+      },
+      {
+        "rank": 49,
+        "name": "프로쉬 식기세척기세제 미니 그린레몬 (50개입 x 1세트)",
+        "brand": null,
+        "price": 13200,
+        "original_price": 19900,
+        "discount_rate": 33,
+        "rating": 5.0,
+        "review_count": 734,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/97476?categoryId=218",
+        "description": "올인원의 강력한 세척력은 그대로! 알뜰한 사용을 위한 미니 사이즈"
+      },
+      {
+        "rank": 50,
+        "name": "슈가버블 크러쉬 초고농축 섬유유연제 데일리로즈 1.5L",
+        "brand": null,
+        "price": 7280,
+        "original_price": 9100,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 179,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/86198?categoryId=218",
+        "description": "마냥 달지 않은 프레쉬한 야생 장미향"
+      },
+      {
+        "rank": 51,
+        "name": "정직한실험실 올리브 오일 샴푸 위드 패밀리 500ml (1개)",
+        "brand": null,
+        "price": 10320,
+        "original_price": 19800,
+        "discount_rate": 47,
+        "rating": 4.9,
+        "review_count": 566,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/90249?categoryId=218",
+        "description": "유기농인증 천연계면활성제 사용, 건조한 두피에 추천하는 샴푸"
+      },
+      {
+        "rank": 52,
+        "name": "프로쉬 변기세정제 미네랄 (750ml x 1개)",
+        "brand": null,
+        "price": 5440,
+        "original_price": 8900,
+        "discount_rate": 38,
+        "rating": 4.9,
+        "review_count": 150,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/88489?categoryId=218",
+        "description": "향긋한 향으로 욕실 내 변기 냄새와 얼룩제거에 탁월한 변기 청소 세정제"
+      },
+      {
+        "rank": 53,
+        "name": "슈가랩 글라스 밀폐용기 3종 택1 (370ml, 630ml, 1040ml)",
+        "brand": null,
+        "price": 5200,
+        "original_price": 10900,
+        "discount_rate": 52,
+        "rating": 4.9,
+        "review_count": 234,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/87813?categoryId=218",
+        "description": "친환경 소재인 바이오PP로 만든 내구성과 안전성이 뛰어난 내열유리 밀폐용기"
+      },
+      {
+        "rank": 54,
+        "name": "[특가]메디힐 레티놀 콜라겐 크림 윤곽 마스크 (10매입)",
+        "brand": null,
+        "price": 17520,
+        "original_price": 39900,
+        "discount_rate": 56,
+        "rating": 4.9,
+        "review_count": 50,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/85683?categoryId=218",
+        "description": "메디힐 레티놀 콜라겐 크림 윤곽 마스크 10매"
+      },
+      {
+        "rank": 55,
+        "name": "[재입고특가] 메디힐 레티놀 콜라겐 아이 앰플 패치",
+        "brand": null,
+        "price": 13520,
+        "original_price": 22900,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 167,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/85243?categoryId=218",
+        "description": "메디힐 레티놀 콜라겐 아이 앰플 패치"
+      },
+      {
+        "rank": 56,
+        "name": "라엘 유기농 순면커버 요실금 롱 라이너 (36개입)",
+        "brand": null,
+        "price": 5040,
+        "original_price": 9000,
+        "discount_rate": 44,
+        "rating": 5.0,
+        "review_count": 260,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/82221?categoryId=218",
+        "description": "유기농 순면 커버로 산뜻하게 초강력 흡수로 당당하게"
+      },
+      {
+        "rank": 57,
+        "name": "메디힐 레티놀 콜라겐 탄력 패드(100매)",
+        "brand": null,
+        "price": 17600,
+        "original_price": 25900,
+        "discount_rate": 32,
+        "rating": 4.8,
+        "review_count": 83,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/85241?categoryId=218",
+        "description": "메디힐 레티놀 콜라겐 탄력 패드"
+      },
+      {
+        "rank": 58,
+        "name": "슈가버블 친환경 주방세제 레몬 크러쉬 용기 2.5L",
+        "brand": null,
+        "price": 6080,
+        "original_price": 7600,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 819,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/102142?categoryId=218",
+        "description": "1종 주방세제로 식기세척은 기본으로 과일,야채까지 세정 가능한 주방세제"
+      },
+      {
+        "rank": 59,
+        "name": "슈가버블 식기세척기 올인원 타블렛세제 500g(10gX50ea)",
+        "brand": null,
+        "price": 14880,
+        "original_price": 18600,
+        "discount_rate": 20,
+        "rating": 4.8,
+        "review_count": 77,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/103303?categoryId=218",
+        "description": "추가 린스 필요 없이 쪼개지 않고 1알로 1번에 !"
+      },
+      {
+        "rank": 60,
+        "name": "슈가버블 친환경 주방세제 레몬 크러쉬 470ml",
+        "brand": null,
+        "price": 3160,
+        "original_price": 3950,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 360,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/99176?categoryId=218",
+        "description": "1종 주방세제로 식기세척은 기본으로 과일,야채까지 세정 가능한 주방세제"
+      }
+    ]
+  }
+}

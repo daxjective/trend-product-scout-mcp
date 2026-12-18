@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "trend-product-scout": {
+      "command": "wsl.exe",
+      "args": [
+        "-e",
+        "/home/user/dev/trend-product-scout-mcp/.venv/bin/python",
+        "/home/user/dev/trend-product-scout-mcp/src/server.py"
+      ]
+    }
+  }
+}

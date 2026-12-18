@@ -1,0 +1,914 @@
+{
+  "key": "popular_oasis",
+  "captured_at": "2026-12-18T20:35:03+09:00",
+  "source_url": "https://www.oasis.co.kr/product/list?categoryId=111&page=1&sort=priority&direction=desc&rows=60",
+  "payload": {
+    "category": "popular",
+    "label": "인기",
+    "category_id": "111",
+    "rating_scale": 5.0,
+    "updated_at": null,
+    "products": [
+      {
+        "rank": 1,
+        "name": "캐나다산 한입 생연어 250g",
+        "brand": null,
+        "price": 11360,
+        "original_price": 19000,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 436,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/131326?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 2,
+        "name": "타르틴 멀티그레인 컨트리 (하프, 500g)",
+        "brand": null,
+        "price": 8720,
+        "original_price": 10900,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 220,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/134479?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 3,
+        "name": "노르웨이산 생연어 슬라이스 200g (1팩)",
+        "brand": null,
+        "price": 12400,
+        "original_price": 19900,
+        "discount_rate": 37,
+        "rating": 4.9,
+        "review_count": 294,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/134814?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 4,
+        "name": "모짜렐라 슈레드 치즈 (200 g X 2개)",
+        "brand": null,
+        "price": 9000,
+        "original_price": 16000,
+        "discount_rate": 43,
+        "rating": 4.9,
+        "review_count": 1496,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/120696?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 5,
+        "name": "나폴리 마르게리타 피자 ( 250g X 1판)",
+        "brand": null,
+        "price": 6675,
+        "original_price": 12900,
+        "discount_rate": 48,
+        "rating": 4.8,
+        "review_count": 1327,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/120599?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 6,
+        "name": "[국산] 새꼬막 800g(생물)",
+        "brand": null,
+        "price": 6792,
+        "original_price": 13000,
+        "discount_rate": 47,
+        "rating": 4.9,
+        "review_count": 5177,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/80816?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 7,
+        "name": "노르웨이산 프리미엄 생연어(횟감용)250g.1팩",
+        "brand": null,
+        "price": 11920,
+        "original_price": 20000,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 9365,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125956?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 8,
+        "name": "완전방사 무항생제 유정란 L (대란) 10구",
+        "brand": null,
+        "price": 4640,
+        "original_price": 6700,
+        "discount_rate": 30,
+        "rating": 5.0,
+        "review_count": 81563,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/102467?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 9,
+        "name": "우리밀 무항생제 고기 손만두 (500g x 2개)",
+        "brand": null,
+        "price": 9200,
+        "original_price": 17800,
+        "discount_rate": 48,
+        "rating": 4.9,
+        "review_count": 2942,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123396?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 10,
+        "name": "발효 콤부차 샤인머스캣맛 ((5g x 20포) - 1박스)",
+        "brand": null,
+        "price": 5200,
+        "original_price": 10000,
+        "discount_rate": 48,
+        "rating": 4.9,
+        "review_count": 390,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/111125?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 11,
+        "name": "우리밀 무항생제 김치 손만두 (500g x 2개)",
+        "brand": null,
+        "price": 9200,
+        "original_price": 17800,
+        "discount_rate": 48,
+        "rating": 4.9,
+        "review_count": 3217,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123397?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 12,
+        "name": "우리밀 무항생제 물만두 (500g x 3개)",
+        "brand": null,
+        "price": 11920,
+        "original_price": 26700,
+        "discount_rate": 55,
+        "rating": 5.0,
+        "review_count": 2688,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123395?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 13,
+        "name": "유기농 세척 영양 12곡(2kg)",
+        "brand": null,
+        "price": 19600,
+        "original_price": 30500,
+        "discount_rate": 35,
+        "rating": 5.0,
+        "review_count": 1738,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/41127?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 14,
+        "name": "평양식 만두(390g)",
+        "brand": null,
+        "price": 5032,
+        "original_price": 10900,
+        "discount_rate": 53,
+        "rating": 4.9,
+        "review_count": 4812,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/82863?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 15,
+        "name": "소고기 미역국(1kg/2~3인분)",
+        "brand": null,
+        "price": 10800,
+        "original_price": 18000,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 8461,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/9063?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 16,
+        "name": "GAP 부사사과 1.3kg(5-7입)",
+        "brand": null,
+        "price": 9440,
+        "original_price": 19900,
+        "discount_rate": 52,
+        "rating": 4.8,
+        "review_count": 1129,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/98649?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 17,
+        "name": "양배추(1.2kg내외) l 유기농",
+        "brand": null,
+        "price": 4480,
+        "original_price": 6600,
+        "discount_rate": 32,
+        "rating": 4.9,
+        "review_count": 29142,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/7448?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 18,
+        "name": "한식곳간 아롱사태 보양전골 밀키트(700g)",
+        "brand": null,
+        "price": 18320,
+        "original_price": 29000,
+        "discount_rate": 36,
+        "rating": 4.9,
+        "review_count": 2218,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/104196?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 19,
+        "name": "GAP 부사사과 1kg(4입)",
+        "brand": null,
+        "price": 7840,
+        "original_price": 17200,
+        "discount_rate": 54,
+        "rating": 4.8,
+        "review_count": 534,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/98652?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 20,
+        "name": "시금치 / 무농약 (200g) (1봉)",
+        "brand": null,
+        "price": 3264,
+        "original_price": 4800,
+        "discount_rate": 32,
+        "rating": 4.9,
+        "review_count": 8587,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/87028?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 21,
+        "name": "송쉐프의 옛날짜장면 밀키트(780g)",
+        "brand": null,
+        "price": 10320,
+        "original_price": 17200,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 1652,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/93979?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 22,
+        "name": "[특가]브로콜리 / 무농약 (300g내외) (1통)",
+        "brand": null,
+        "price": 2944,
+        "original_price": 5600,
+        "discount_rate": 47,
+        "rating": 4.9,
+        "review_count": 9528,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/74081?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 23,
+        "name": "천연발효종 탕종우유식빵 (390gX1개입)",
+        "brand": null,
+        "price": 4160,
+        "original_price": 7000,
+        "discount_rate": 40,
+        "rating": 4.8,
+        "review_count": 22904,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/3479?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 24,
+        "name": "[특가]브로콜리 l 유기농 (250g) (1통)",
+        "brand": null,
+        "price": 3720,
+        "original_price": 6600,
+        "discount_rate": 43,
+        "rating": 4.9,
+        "review_count": 18195,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/7444?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 25,
+        "name": "[특가 / GAP 저탄소] 부사사과 1kg(5-6입)",
+        "brand": null,
+        "price": 7840,
+        "original_price": 16500,
+        "discount_rate": 52,
+        "rating": 4.9,
+        "review_count": 16087,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/44793?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 26,
+        "name": "소화가 잘되는 락토프리 우유 ((900ml X 2개))",
+        "brand": null,
+        "price": 5360,
+        "original_price": 9000,
+        "discount_rate": 40,
+        "rating": 5.0,
+        "review_count": 24075,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/81798?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 27,
+        "name": "무항생제 1++ 한우 부채살 (200g)",
+        "brand": null,
+        "price": 31365,
+        "original_price": 40900,
+        "discount_rate": 23,
+        "rating": 4.8,
+        "review_count": 114,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128190?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 28,
+        "name": "무항생제 1++ 한우 채끝 (200g)",
+        "brand": null,
+        "price": 26265,
+        "original_price": 39900,
+        "discount_rate": 34,
+        "rating": 4.8,
+        "review_count": 276,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128186?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 29,
+        "name": "[농할20%쿠폰][무농약 / 햇상품] 노지감귤, 로얄과(1kg) (1kg x 1개)",
+        "brand": null,
+        "price": 4080,
+        "original_price": 14000,
+        "discount_rate": 70,
+        "rating": 4.8,
+        "review_count": 1320,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/100183?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 30,
+        "name": "1등급이상 한우 등심 구이용 (200g/냉장)",
+        "brand": null,
+        "price": 19040,
+        "original_price": 36000,
+        "discount_rate": 47,
+        "rating": 4.8,
+        "review_count": 4448,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/92871?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 31,
+        "name": "무항생제 1++ 한우 국거리 (세절, 300g)",
+        "brand": null,
+        "price": 15215,
+        "original_price": 21900,
+        "discount_rate": 30,
+        "rating": 4.8,
+        "review_count": 1451,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128193?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 32,
+        "name": "무항생제 1++ 한우 국거리 (덩어리, 300g)",
+        "brand": null,
+        "price": 15215,
+        "original_price": 21900,
+        "discount_rate": 30,
+        "rating": 4.8,
+        "review_count": 854,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128194?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 33,
+        "name": "[햇상품]감자 | 유기농 (800g)",
+        "brand": null,
+        "price": 3872,
+        "original_price": 5700,
+        "discount_rate": 32,
+        "rating": 4.9,
+        "review_count": 20354,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/8368?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 34,
+        "name": "절단 대파 l 무농약 (200g) (1개)",
+        "brand": null,
+        "price": 2512,
+        "original_price": 3700,
+        "discount_rate": 32,
+        "rating": 4.8,
+        "review_count": 9055,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/7452?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 35,
+        "name": "[무농약] 시금치 (200g)",
+        "brand": null,
+        "price": 3240,
+        "original_price": 7200,
+        "discount_rate": 55,
+        "rating": 4.9,
+        "review_count": 51467,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/1264?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 36,
+        "name": "무농약 4℃ 설향 딸기 (특 500g X 1개)",
+        "brand": null,
+        "price": 15800,
+        "original_price": 26000,
+        "discount_rate": 39,
+        "rating": 4.8,
+        "review_count": 4343,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/62658?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 37,
+        "name": "동물복지유정란 황금빛 구운유정란 (10구)",
+        "brand": null,
+        "price": 4960,
+        "original_price": 7990,
+        "discount_rate": 37,
+        "rating": 4.9,
+        "review_count": 18938,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/5375?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 38,
+        "name": "제주 맑은콩 무농약 콩나물 (300g)",
+        "brand": null,
+        "price": 880,
+        "original_price": 1390,
+        "discount_rate": 36,
+        "rating": 4.9,
+        "review_count": 259833,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/1303?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 39,
+        "name": "[26년 햇상품]꿀고랭지한입꿀사과(5~6입) (1kg내외 x 1팩)",
+        "brand": null,
+        "price": 7680,
+        "original_price": 14000,
+        "discount_rate": 45,
+        "rating": 4.8,
+        "review_count": 23688,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/63852?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 40,
+        "name": "무인산염 새우로 만든 새우만두 (462g x 3개)",
+        "brand": null,
+        "price": 16720,
+        "original_price": 36000,
+        "discount_rate": 53,
+        "rating": 4.9,
+        "review_count": 966,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/132058?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 41,
+        "name": "파채 (180g)/무농약",
+        "brand": null,
+        "price": 2312,
+        "original_price": 3400,
+        "discount_rate": 32,
+        "rating": 4.9,
+        "review_count": 11329,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/2799?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 42,
+        "name": "절단 대파 (200g)/무농약",
+        "brand": null,
+        "price": 2320,
+        "original_price": 3420,
+        "discount_rate": 32,
+        "rating": 4.9,
+        "review_count": 3741,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/74091?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 43,
+        "name": "GAP 무농약 느타리버섯 (200g x 2개)",
+        "brand": null,
+        "price": 2000,
+        "original_price": 3600,
+        "discount_rate": 44,
+        "rating": 4.9,
+        "review_count": 107188,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/103704?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 44,
+        "name": "[농할20%쿠폰,특가]GAP 제주 황금향 1kg(5-8입)",
+        "brand": null,
+        "price": 5340,
+        "original_price": 12600,
+        "discount_rate": 57,
+        "rating": 4.8,
+        "review_count": 612,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/113712?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 45,
+        "name": "[농할20%쿠폰] 우리돼지 꽃삼겹 (300g)",
+        "brand": null,
+        "price": 9030,
+        "original_price": 14900,
+        "discount_rate": 39,
+        "rating": 4.9,
+        "review_count": 11561,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/25394?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 46,
+        "name": "[창화루] 새우쇼마이(300g)",
+        "brand": null,
+        "price": 10800,
+        "original_price": 13500,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 974,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/42168?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 47,
+        "name": "[농할20%쿠폰] 무항생제 우리한돈 목심(구이용/300g)",
+        "brand": null,
+        "price": 7630,
+        "original_price": 12500,
+        "discount_rate": 38,
+        "rating": 4.9,
+        "review_count": 18730,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/5707?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 48,
+        "name": "국내산 대파(500g 내외)",
+        "brand": null,
+        "price": 2040,
+        "original_price": 3200,
+        "discount_rate": 36,
+        "rating": 4.9,
+        "review_count": 46464,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/11437?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 49,
+        "name": "[제철특가] 통영 생굴 (중굴,300g)",
+        "brand": null,
+        "price": 7110,
+        "original_price": 12000,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 6105,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/35529?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 50,
+        "name": "1등급이상 우리암퇘지 한돈 칼집 삼겹살(구이용/500g)",
+        "brand": null,
+        "price": 15840,
+        "original_price": 33000,
+        "discount_rate": 52,
+        "rating": 4.8,
+        "review_count": 1205,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123179?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 51,
+        "name": "1등급이상 우리암퇘지 한돈 수육용 삼겹살(500g)",
+        "brand": null,
+        "price": 15840,
+        "original_price": 33000,
+        "discount_rate": 52,
+        "rating": 4.8,
+        "review_count": 1775,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123180?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 52,
+        "name": "1등급이상 한우 암소 우둔 육회 170g",
+        "brand": null,
+        "price": 12560,
+        "original_price": 20000,
+        "discount_rate": 37,
+        "rating": 4.9,
+        "review_count": 3362,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/80817?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 53,
+        "name": "1등급이상 우리암퇘지 한돈 다짐육(냉장, 500g)",
+        "brand": null,
+        "price": 5520,
+        "original_price": 10000,
+        "discount_rate": 44,
+        "rating": 4.8,
+        "review_count": 3144,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123182?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 54,
+        "name": "국산 유기농 오트밀 가루 (200g)",
+        "brand": null,
+        "price": 4480,
+        "original_price": 6900,
+        "discount_rate": 35,
+        "rating": 5.0,
+        "review_count": 840,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/87001?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 55,
+        "name": "완전방사유정란 율란 L (대란) 10구",
+        "brand": null,
+        "price": 6072,
+        "original_price": 10700,
+        "discount_rate": 43,
+        "rating": 4.9,
+        "review_count": 30101,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/4371?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 56,
+        "name": "1등급이상 한우 채끝 구이용 (200g/냉장)",
+        "brand": null,
+        "price": 22240,
+        "original_price": 40000,
+        "discount_rate": 44,
+        "rating": 4.8,
+        "review_count": 3215,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/92872?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 57,
+        "name": "[농할20%쿠폰] 한돈 목심 (구이용,1kg)",
+        "brand": null,
+        "price": 19530,
+        "original_price": 34110,
+        "discount_rate": 42,
+        "rating": 4.9,
+        "review_count": 1913,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/129009?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 58,
+        "name": "무항생제 1++ 한우 양지 국거리용 (세절, 300g)",
+        "brand": null,
+        "price": 21165,
+        "original_price": 31900,
+        "discount_rate": 33,
+        "rating": 4.9,
+        "review_count": 260,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128191?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 59,
+        "name": "무항생제 1++ 한우 양지 (덩어리, 300g)",
+        "brand": null,
+        "price": 21165,
+        "original_price": 31900,
+        "discount_rate": 33,
+        "rating": 4.9,
+        "review_count": 476,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/128192?categoryId=111",
+        "description": null
+      },
+      {
+        "rank": 60,
+        "name": "[농할20%쿠폰] 한돈 삼겹살 (구이용.1kg)",
+        "brand": null,
+        "price": 18320,
+        "original_price": 37530,
+        "discount_rate": 51,
+        "rating": 4.8,
+        "review_count": 1841,
+        "tags": [
+          "상세참고"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/129007?categoryId=111",
+        "description": null
+      }
+    ]
+  }
+}

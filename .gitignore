@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+*.log
+
+# 실시간 조회 캐시(런타임 생성물). 오프라인 폴백 스냅샷(data/snapshots)은 커밋한다.
+data/cache/

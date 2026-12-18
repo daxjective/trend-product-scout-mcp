@@ -1,0 +1,481 @@
+{
+  "get_trending_keywords": {
+    "tool": "get_trending_keywords",
+    "generated_at": "2026-12-18T20:38:59+09:00",
+    "geo": "KR",
+    "feed_title": "Daily Search Trends",
+    "updated_at": "2026-12-18T19:30:00+09:00",
+    "limit": 3,
+    "keywords": [
+      {
+        "rank": 1,
+        "keyword": "사업",
+        "approx_traffic": "500+",
+        "published_at": "2026-12-18T19:30:00+09:00",
+        "news_count": 3,
+        "news": [
+          {
+            "title": "SK스퀘어, FSK L&S 지분 768억원에 SK네트웍스 매각",
+            "source": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261218135400017"
+          },
+          {
+            "title": "SK네트웍스 AI 산업 연계 물류 사업 확대",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12237895"
+          },
+          {
+            "title": "SK스퀘어, 비핵심 계열사 정리 속도…AI·반도체 투자에 집중",
+            "source": "한국경제",
+            "url": "https://www.hankyung.com/article/2026121895736"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "keyword": "로벤",
+        "approx_traffic": "200+",
+        "published_at": "2026-12-18T19:30:00+09:00",
+        "news_count": 0,
+        "news": []
+      },
+      {
+        "rank": 3,
+        "keyword": "배우자",
+        "approx_traffic": "200+",
+        "published_at": "2026-12-18T19:30:00+09:00",
+        "news_count": 3,
+        "news": [
+          {
+            "title": "키? 재산? 나이?…’희망 배우자 스펙’ 1순위 물어보니",
+            "source": "연합뉴스TV",
+            "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218165751FbJ"
+          },
+          {
+            "title": "“연봉 8천·자산 4억은 있어야”…요즘 남녀 결혼 조건 봤더니 [잇슈#태그]",
+            "source": "KBS 뉴스",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741555"
+          },
+          {
+            "title": "\"키 178㎝, 연봉 8000만원, 자산 4억, 사무직\"…미혼 여성이 꼽은 '신랑감'",
+            "source": "뉴스1",
+            "url": "https://www.news1.kr/society/general-society/6389543"
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "origin": "snapshot",
+      "offline": true,
+      "stale": true,
+      "sources": [
+        {
+          "key": "trending_KR",
+          "name": "Google Trends 일간 급상승 (RSS)",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:34:53+09:00",
+          "age_seconds": 246,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        }
+      ],
+      "notice": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+    }
+  },
+  "get_popular_products": {
+    "tool": "get_popular_products",
+    "generated_at": "2026-12-18T20:38:59+09:00",
+    "category": "beauty",
+    "category_label": "뷰티",
+    "rating_scale": 5.0,
+    "updated_at": "2026-12-18T05:00:00+09:00",
+    "available_categories": [
+      {
+        "key": "beauty",
+        "label": "뷰티"
+      },
+      {
+        "key": "books",
+        "label": "도서"
+      },
+      {
+        "key": "snack",
+        "label": "간식"
+      },
+      {
+        "key": "living",
+        "label": "생필품"
+      },
+      {
+        "key": "popular",
+        "label": "인기"
+      }
+    ],
+    "limit": 3,
+    "products": [
+      {
+        "rank": 1,
+        "name": "펩타이드 3엑스 모공톡스 탄력 앰플",
+        "brand": "일소",
+        "price": 19900,
+        "original_price": null,
+        "discount_rate": 28,
+        "rating": 4,
+        "review_count": 11,
+        "tags": [
+          "자극없는",
+          "블랙헤드없어지는",
+          "산뜻한"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2203825",
+        "rank_delta": 2,
+        "is_new": false,
+        "description": "펩타이드 3엑스 모공톡스 탄력 앰플 30ml"
+      },
+      {
+        "rank": 2,
+        "name": "아임피토 비타민 마스크",
+        "brand": "리더스",
+        "price": 10900,
+        "original_price": null,
+        "discount_rate": 63,
+        "rating": 4.81,
+        "review_count": 16,
+        "tags": [
+          "브리이트닝효과있는",
+          "미백효과가있는",
+          "따갑지않은"
+        ],
+        "url": "https://www.hwahae.co.kr/products/1974862",
+        "rank_delta": 0,
+        "is_new": false,
+        "description": "[미백/생기] 아임피토 비타민 마스크 10매"
+      },
+      {
+        "rank": 3,
+        "name": "아미노산 크림",
+        "brand": "딕셔니스트",
+        "price": 33000,
+        "original_price": null,
+        "discount_rate": 56,
+        "rating": 4.65,
+        "review_count": 2047,
+        "tags": [
+          "리치하지않은",
+          "속건조에효과있는",
+          "보습잘되는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2060941",
+        "rank_delta": -2,
+        "is_new": false,
+        "description": "아미노산 크림 50ml 더블세트"
+      }
+    ],
+    "meta": {
+      "origin": "snapshot",
+      "offline": true,
+      "stale": true,
+      "sources": [
+        {
+          "key": "catalog_beauty",
+          "name": "화해 실시간 뷰티 랭킹",
+          "url": "https://www.hwahae.co.kr/rankings",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:34:53+09:00",
+          "age_seconds": 246,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        }
+      ],
+      "notice": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+    }
+  },
+  "get_related_products": {
+    "tool": "get_related_products",
+    "generated_at": "2026-12-18T20:38:59+09:00",
+    "keyword": "만두",
+    "category": "auto",
+    "related_keywords": [],
+    "related_products": [
+      {
+        "rank": 2,
+        "name": "우리밀 무항생제 고기 손만두 (500g x 2개)",
+        "brand": null,
+        "price": 9200,
+        "original_price": 17800,
+        "discount_rate": 48,
+        "rating": 4.9,
+        "review_count": 2942,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123396?categoryId=119",
+        "description": "담백한 풍미와 육즙이 담긴 전통 손만두 무항생제 돈육/국내산 채소 100%",
+        "category": "snack",
+        "category_label": "간식",
+        "match_score": 14,
+        "match_reason": "이름에 '만두' 포함, 설명에 '만두' 포함"
+      },
+      {
+        "rank": 6,
+        "name": "우리밀 무항생제 물만두 (500g x 3개)",
+        "brand": null,
+        "price": 11920,
+        "original_price": 26700,
+        "discount_rate": 55,
+        "rating": 5.0,
+        "review_count": 2688,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123395?categoryId=119",
+        "description": "우리밀/무항생제 돈육/국내산 채소로 만든 담백한 맛있는 물만두",
+        "category": "snack",
+        "category_label": "간식",
+        "match_score": 14,
+        "match_reason": "이름에 '만두' 포함, 설명에 '만두' 포함"
+      },
+      {
+        "rank": 8,
+        "name": "무인산염 새우로 만든 새우만두 (462g x 3개)",
+        "brand": null,
+        "price": 16720,
+        "original_price": 36000,
+        "discount_rate": 53,
+        "rating": 4.9,
+        "review_count": 966,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/132058?categoryId=119",
+        "description": "쫀득한 만두피와 탱글한 새우의 조화, 프리미엄 새우만두 무항생제 돈육/국내산 채소 100%",
+        "category": "snack",
+        "category_label": "간식",
+        "match_score": 14,
+        "match_reason": "이름에 '만두' 포함, 설명에 '만두' 포함"
+      }
+    ],
+    "related_news": [],
+    "search_links": {
+      "naver_search": "https://search.naver.com/search.naver?query=%EB%A7%8C%EB%91%90",
+      "naver_shopping": "https://search.shopping.naver.com/search/all?query=%EB%A7%8C%EB%91%90",
+      "google_trends": "https://trends.google.com/trends/explore?q=%EB%A7%8C%EB%91%90&geo=KR",
+      "hwahae_search": "https://www.hwahae.co.kr/search?q=%EB%A7%8C%EB%91%90"
+    },
+    "meta": {
+      "origin": "snapshot",
+      "offline": true,
+      "stale": true,
+      "sources": [
+        {
+          "key": "catalog_beauty",
+          "name": "화해 실시간 뷰티 랭킹",
+          "url": "https://www.hwahae.co.kr/rankings",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:34:53+09:00",
+          "age_seconds": 246,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        },
+        {
+          "key": "catalog_books",
+          "name": "YES24 베스트셀러",
+          "url": "https://www.yes24.com/Product/Category/BestSeller?CategoryNumber=001",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:34:58+09:00",
+          "age_seconds": 241,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        },
+        {
+          "key": "catalog_snack",
+          "name": "오아시스마켓 간식 카테고리 인기순",
+          "url": "https://www.oasis.co.kr/product/list?categoryId=119&page=1&sort=priority&direction=desc&rows=60",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:35:00+09:00",
+          "age_seconds": 239,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        },
+        {
+          "key": "catalog_living",
+          "name": "오아시스마켓 생활/주방 카테고리 인기순",
+          "url": "https://www.oasis.co.kr/product/list?categoryId=218&page=1&sort=priority&direction=desc&rows=60",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:35:02+09:00",
+          "age_seconds": 237,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        },
+        {
+          "key": "catalog_popular",
+          "name": "오아시스마켓 인기 카테고리",
+          "url": "https://www.oasis.co.kr/product/list?categoryId=111&page=1&sort=priority&direction=desc&rows=60",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:35:03+09:00",
+          "age_seconds": 236,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        }
+      ],
+      "notice": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 연관 검색어를 불러오지 못했습니다. ('네이버 검색 자동완성' 데이터를 가져오지 못했고, 캐시·스냅샷도 없습니다. 원인: 오프라인 모드(SCOUT_OFFLINE=1)) / 관련 뉴스를 불러오지 못했습니다. ('Google 뉴스 검색 RSS' 데이터를 가져오지 못했고, 캐시·스냅샷도 없습니다. 원인: 오프라인 모드(SCOUT_OFFLINE=1))"
+    }
+  },
+  "suggest_content_angles": {
+    "tool": "suggest_content_angles",
+    "generated_at": "2026-12-18T20:38:59+09:00",
+    "mode": "keyword",
+    "keyword": "만두",
+    "geo": null,
+    "channel": "스레드",
+    "angles": [
+      {
+        "id": 1,
+        "type": "ranking_pick",
+        "title": "만두 관련 랭킹에서 먼저 볼 상품: 우리밀 무항생제 고기 손만두 (500g x 2개)",
+        "hook": "랭킹 상위에 '우리밀 무항생제 고기 손만두 (500g x 2개)'가 보입니다. 가격은 9,200원 · 48% 할인.",
+        "outline": [
+          "1위 상품의 이름·가격·리뷰 수를 한 줄로 정리",
+          "리뷰 키워드(냉동)로 장점과 아쉬운 점 나누기",
+          "비슷한 가격대 대안을 하나만 비교해 마무리"
+        ],
+        "format": "스레드",
+        "evidence": [
+          "2위 / 우리밀 무항생제 고기 손만두 (500g x 2개) / 9,200원 / 48% 할인 / 평점 4.9 · 리뷰 2,942건",
+          "6위 / 우리밀 무항생제 물만두 (500g x 3개) / 11,920원 / 55% 할인 / 평점 5.0 · 리뷰 2,688건",
+          "8위 / 무인산염 새우로 만든 새우만두 (462g x 3개) / 16,720원 / 53% 할인 / 평점 4.9 · 리뷰 966건"
+        ],
+        "hashtags": [
+          "#만두"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "checklist",
+        "title": "'만두'를 고를 때 후회 없는 체크리스트 1가지",
+        "hook": "만두 검색창에 치기 전에 이 1개만 확인하세요.",
+        "outline": [
+          "기준 1. 냉동 한 줄로 판단법 적기"
+        ],
+        "format": "스레드",
+        "evidence": [
+          "리뷰 키워드: 냉동"
+        ],
+        "hashtags": [
+          "#만두"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "price_guide",
+        "title": "'만두' 가격대별 선택 가이드",
+        "hook": "들어오는 가격이 8,400원부터 16,720원까지입니다.",
+        "outline": [
+          "가성비: [창화당] 쫄비빔만두(645g) (8,400원)",
+          "고가: 무인산염 새우로 만든 새우만두 (462g x 3개) (16,720원)",
+          "중간 가격대에서 하나를 골라 '누구에게 맞는지' 한 줄로 정리"
+        ],
+        "format": "스레드",
+        "evidence": [
+          "최저 8,400원 · 최고 16,720원",
+          "10위 / [창화당] 쫄비빔만두(645g) / 8,400원 / 39% 할인 / 평점 4.9 · 리뷰 1,138건",
+          "8위 / 무인산염 새우로 만든 새우만두 (462g x 3개) / 16,720원 / 53% 할인 / 평점 4.9 · 리뷰 966건"
+        ],
+        "hashtags": [
+          "#만두",
+          "#가격비교"
+        ]
+      }
+    ],
+    "seed": {
+      "related_keywords": [],
+      "related_products": [
+        {
+          "category": "snack",
+          "rank": 2,
+          "name": "우리밀 무항생제 고기 손만두 (500g x 2개)"
+        },
+        {
+          "category": "snack",
+          "rank": 6,
+          "name": "우리밀 무항생제 물만두 (500g x 3개)"
+        },
+        {
+          "category": "snack",
+          "rank": 8,
+          "name": "무인산염 새우로 만든 새우만두 (462g x 3개)"
+        },
+        {
+          "category": "snack",
+          "rank": 10,
+          "name": "[창화당] 쫄비빔만두(645g)"
+        },
+        {
+          "category": "snack",
+          "rank": 30,
+          "name": "맛있는 한우 물만두 (360g X 2개)"
+        }
+      ],
+      "related_news": []
+    },
+    "meta": {
+      "origin": "snapshot",
+      "offline": true,
+      "stale": true,
+      "sources": [
+        {
+          "key": "catalog_beauty",
+          "name": "화해 실시간 뷰티 랭킹",
+          "url": "https://www.hwahae.co.kr/rankings",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:34:53+09:00",
+          "age_seconds": 246,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        },
+        {
+          "key": "catalog_books",
+          "name": "YES24 베스트셀러",
+          "url": "https://www.yes24.com/Product/Category/BestSeller?CategoryNumber=001",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:34:58+09:00",
+          "age_seconds": 241,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        },
+        {
+          "key": "catalog_snack",
+          "name": "오아시스마켓 간식 카테고리 인기순",
+          "url": "https://www.oasis.co.kr/product/list?categoryId=119&page=1&sort=priority&direction=desc&rows=60",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:35:00+09:00",
+          "age_seconds": 239,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        },
+        {
+          "key": "catalog_living",
+          "name": "오아시스마켓 생활/주방 카테고리 인기순",
+          "url": "https://www.oasis.co.kr/product/list?categoryId=218&page=1&sort=priority&direction=desc&rows=60",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:35:02+09:00",
+          "age_seconds": 237,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        },
+        {
+          "key": "catalog_popular",
+          "name": "오아시스마켓 인기 카테고리",
+          "url": "https://www.oasis.co.kr/product/list?categoryId=111&page=1&sort=priority&direction=desc&rows=60",
+          "origin": "snapshot",
+          "fetched_at": "2026-12-18T20:35:03+09:00",
+          "age_seconds": 236,
+          "stale": true,
+          "note": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1))"
+        }
+      ],
+      "notice": "실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 실시간 조회 실패로 내장 스냅샷을 사용했습니다. (오프라인 모드(SCOUT_OFFLINE=1)) / 연관 검색어를 불러오지 못했습니다. ('네이버 검색 자동완성' 데이터를 가져오지 못했고, 캐시·스냅샷도 없습니다. 원인: 오프라인 모드(SCOUT_OFFLINE=1)) / 관련 뉴스를 불러오지 못했습니다. ('Google 뉴스 검색 RSS' 데이터를 가져오지 못했고, 캐시·스냅샷도 없습니다. 원인: 오프라인 모드(SCOUT_OFFLINE=1))"
+    }
+  }
+}

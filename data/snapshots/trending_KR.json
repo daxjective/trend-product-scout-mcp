@@ -1,0 +1,210 @@
+{
+  "key": "trending_KR",
+  "captured_at": "2026-12-18T20:34:53+09:00",
+  "source_url": "https://trends.google.com/trending/rss?geo=KR",
+  "payload": {
+    "geo": "KR",
+    "feed_title": "Daily Search Trends",
+    "updated_at": "2026-12-18T19:30:00+09:00",
+    "keywords": [
+      {
+        "rank": 1,
+        "keyword": "사업",
+        "approx_traffic": "500+",
+        "published_at": "2026-12-18T19:30:00+09:00",
+        "news": [
+          {
+            "title": "SK스퀘어, FSK L&S 지분 768억원에 SK네트웍스 매각",
+            "source": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261218135400017"
+          },
+          {
+            "title": "SK네트웍스 AI 산업 연계 물류 사업 확대",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12237895"
+          },
+          {
+            "title": "SK스퀘어, 비핵심 계열사 정리 속도…AI·반도체 투자에 집중",
+            "source": "한국경제",
+            "url": "https://www.hankyung.com/article/2026121895736"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "keyword": "로벤",
+        "approx_traffic": "200+",
+        "published_at": "2026-12-18T19:30:00+09:00",
+        "news": []
+      },
+      {
+        "rank": 3,
+        "keyword": "배우자",
+        "approx_traffic": "200+",
+        "published_at": "2026-12-18T19:30:00+09:00",
+        "news": [
+          {
+            "title": "키? 재산? 나이?…’희망 배우자 스펙’ 1순위 물어보니",
+            "source": "연합뉴스TV",
+            "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218165751FbJ"
+          },
+          {
+            "title": "“연봉 8천·자산 4억은 있어야”…요즘 남녀 결혼 조건 봤더니 [잇슈#태그]",
+            "source": "KBS 뉴스",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741555"
+          },
+          {
+            "title": "\"키 178㎝, 연봉 8000만원, 자산 4억, 사무직\"…미혼 여성이 꼽은 '신랑감'",
+            "source": "뉴스1",
+            "url": "https://www.news1.kr/society/general-society/6389543"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "keyword": "kbs",
+        "approx_traffic": "200+",
+        "published_at": "2026-12-18T19:00:00+09:00",
+        "news": []
+      },
+      {
+        "rank": 5,
+        "keyword": "박동원",
+        "approx_traffic": "2000+",
+        "published_at": "2026-12-18T18:50:00+09:00",
+        "news": [
+          {
+            "title": "'아무리 GG 포수 있다지만' FA 최재훈, 장기전 불가피? 한화도 베테랑은 필요한데",
+            "source": "Chosunbiz",
+            "url": "https://biz.chosun.com/sports/baseball/2026/12/18/GM3DQZJUGRSWKYTFGZQTENRQGY/"
+          },
+          {
+            "title": "박동원, LG 단독 입찰 중론 맞지만... 업계의 다른 시선 \"진심을 보는 선수, 금액 낮아도 옮길 수도\"",
+            "source": "머니투데이",
+            "url": "https://www.mt.co.kr/sports/2026/12/17/2026121618114252808"
+          },
+          {
+            "title": "서울 전역·경기 12곳 토허제 6개월 연장, 커뮤니티 반응",
+            "source": "시사매거진",
+            "url": "https://www.sisamagazine.co.kr/hot/25098732-b770-47d0-9551-9fbb7baa0b19"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "keyword": "천천히 강렬하게",
+        "approx_traffic": "2000+",
+        "published_at": "2026-12-18T18:40:00+09:00",
+        "news": [
+          {
+            "title": "흥행은 ‘천천히’, 논란은 ‘강렬하게’…노희경의 아쉬운 귀환 [한현정의 직구리뷰]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/hot-issues/12235493"
+          },
+          {
+            "title": "버려진 자매, 노래로 꿈 찾다…딴따라 길 연 '천천히 강렬하게'",
+            "source": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261218101300005"
+          },
+          {
+            "title": "송혜교의 첫 가수는 김설현 '천천히 강렬하게' 파트2 오늘 공개",
+            "source": "뉴시스",
+            "url": "https://www.newsis.com/view/NISX20261218_0003914704"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "keyword": "남희석",
+        "approx_traffic": "100+",
+        "published_at": "2026-12-18T18:30:00+09:00",
+        "news": [
+          {
+            "title": "남희석 둘째 딸, 서울대·이대 동시 합격…자식 농사 '대박'",
+            "source": "머니투데이",
+            "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121722313095507"
+          },
+          {
+            "title": "서울대부터 카이스트·NYU까지…올해 연예계 ‘자식 농사’ 풍년이요",
+            "source": "스포츠경향",
+            "url": "https://sports.khan.co.kr/article/202612181134003"
+          },
+          {
+            "title": "남희석 ‘자식농사 대박’…딸, 서울대·이대 약대 동시 합격",
+            "source": "이데일리",
+            "url": "https://www.edaily.co.kr/News/Read?newsId=01640006645679832&mediaCodeNo=257"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "keyword": "가요대축제",
+        "approx_traffic": "500+",
+        "published_at": "2026-12-18T18:20:00+09:00",
+        "news": [
+          {
+            "title": "이수만, 오늘 KBS '가요대축제' 등장…개회사로 개막 선포",
+            "source": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261218072800005"
+          },
+          {
+            "title": "‘가요대축제’ 이수만이 포문 열었다..”K팝, 세계적 문화 언어 됐다”",
+            "source": "Chosunbiz",
+            "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/G42WENJVG4ZGGNDEGQZWEN3EGM/"
+          },
+          {
+            "title": "‘믿드맘무’ 마마무, 솔라·문별·휘인·화사 완전체로 귀환…오늘(18일) ‘가요대축제’ 출격",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/entertain/12238046"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "keyword": "임은정",
+        "approx_traffic": "1000+",
+        "published_at": "2026-12-18T18:20:00+09:00",
+        "news": [
+          {
+            "title": "임은정, 한준호 행안부 장관 임명 전 \"대통령님 말려달라\"",
+            "source": "MBC 뉴스",
+            "url": "https://imnews.imbc.com/news/2026/society/article/10001654_36918.html"
+          },
+          {
+            "title": "임은정 \"한준호, 헌혈·골수 구별 못하는데 경찰청·중수청 구별하시겠나\"",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/national/court_law/2026/12/18/PIUUI4EBWZANDIQJB2NNX6SSXE/"
+          },
+          {
+            "title": "[단독]“청문회 위증하면 고발”… 한준호의 ‘내로남불’",
+            "source": "문화일보",
+            "url": "https://www.munhwa.com/article/11639455"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "keyword": "2호선",
+        "approx_traffic": "1000+",
+        "published_at": "2026-12-18T18:20:00+09:00",
+        "news": [
+          {
+            "title": "서울 지하철 2호선 신호장애로 퇴근길 혼란 극심…복구는 완료",
+            "source": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261218166600004"
+          },
+          {
+            "title": "서울 지하철 2호선 '신호 오류' 지연 운행‥20여 분만 정상 운행",
+            "source": "MBC 뉴스",
+            "url": "https://imnews.imbc.com/news/2026/society/article/10001660_36918.html"
+          },
+          {
+            "title": "[속보] 서울 지하철 2호선 지연 운행...신대방~합정역 신호 오류",
+            "source": "YTN",
+            "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612181846263535_005.html"
+          }
+        ]
+      }
+    ]
+  }
+}

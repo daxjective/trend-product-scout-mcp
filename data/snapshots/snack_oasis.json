@@ -1,0 +1,914 @@
+{
+  "key": "snack_oasis",
+  "captured_at": "2026-12-18T20:35:00+09:00",
+  "source_url": "https://www.oasis.co.kr/product/list?categoryId=119&page=1&sort=priority&direction=desc&rows=60",
+  "payload": {
+    "category": "snack",
+    "label": "간식",
+    "category_id": "119",
+    "rating_scale": 5.0,
+    "updated_at": null,
+    "products": [
+      {
+        "rank": 1,
+        "name": "우리밀 무항생제 김치 손만두 (500g x 2개)",
+        "brand": null,
+        "price": 9200,
+        "original_price": 17800,
+        "discount_rate": 48,
+        "rating": 4.9,
+        "review_count": 3217,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123397?categoryId=119",
+        "description": "좋은 재료라 담백한 맛이 일품 국내산 100% 김치와 무항생제 돈육"
+      },
+      {
+        "rank": 2,
+        "name": "우리밀 무항생제 고기 손만두 (500g x 2개)",
+        "brand": null,
+        "price": 9200,
+        "original_price": 17800,
+        "discount_rate": 48,
+        "rating": 4.9,
+        "review_count": 2942,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123396?categoryId=119",
+        "description": "담백한 풍미와 육즙이 담긴 전통 손만두 무항생제 돈육/국내산 채소 100%"
+      },
+      {
+        "rank": 3,
+        "name": "타르틴 멀티그레인 컨트리 (하프, 500g)",
+        "brand": null,
+        "price": 8720,
+        "original_price": 10900,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 220,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/134479?categoryId=119",
+        "description": "빵의 본질에 집중한 시그니처 사워도우"
+      },
+      {
+        "rank": 4,
+        "name": "돈나소피아 부라타치즈 2박스 (100g×12개)",
+        "brand": null,
+        "price": 31200,
+        "original_price": 81600,
+        "discount_rate": 61,
+        "rating": 5.0,
+        "review_count": 2640,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/118265?categoryId=119",
+        "description": "고급스런 식감과 풍미가 뛰어난 프리미엄 부라타치즈"
+      },
+      {
+        "rank": 5,
+        "name": "돈나소피아 부라타치즈 1박스 (100g×6개)",
+        "brand": null,
+        "price": 15920,
+        "original_price": 40800,
+        "discount_rate": 60,
+        "rating": 5.0,
+        "review_count": 5199,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/118262?categoryId=119",
+        "description": "고급스런 식감과 풍미가 뛰어난 프리미엄 부라타치즈"
+      },
+      {
+        "rank": 6,
+        "name": "우리밀 무항생제 물만두 (500g x 3개)",
+        "brand": null,
+        "price": 11920,
+        "original_price": 26700,
+        "discount_rate": 55,
+        "rating": 5.0,
+        "review_count": 2688,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123395?categoryId=119",
+        "description": "우리밀/무항생제 돈육/국내산 채소로 만든 담백한 맛있는 물만두"
+      },
+      {
+        "rank": 7,
+        "name": "동물복지유정란 황금빛 구운유정란 (10구)",
+        "brand": null,
+        "price": 4960,
+        "original_price": 7990,
+        "discount_rate": 37,
+        "rating": 4.9,
+        "review_count": 18938,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/5375?categoryId=119",
+        "description": "동물복지 유정란으로 구운 영양간식 구운란"
+      },
+      {
+        "rank": 8,
+        "name": "무인산염 새우로 만든 새우만두 (462g x 3개)",
+        "brand": null,
+        "price": 16720,
+        "original_price": 36000,
+        "discount_rate": 53,
+        "rating": 4.9,
+        "review_count": 966,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/132058?categoryId=119",
+        "description": "쫀득한 만두피와 탱글한 새우의 조화, 프리미엄 새우만두 무항생제 돈육/국내산 채소 100%"
+      },
+      {
+        "rank": 9,
+        "name": "상쾌한 아침 우유식빵 (300g)",
+        "brand": null,
+        "price": 2240,
+        "original_price": 3980,
+        "discount_rate": 43,
+        "rating": 4.8,
+        "review_count": 2278,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123012?categoryId=119",
+        "description": "우유의 고소한 풍미가 느껴지며, 촉촉하고 부드러운 우유식빵"
+      },
+      {
+        "rank": 10,
+        "name": "[창화당] 쫄비빔만두(645g)",
+        "brand": null,
+        "price": 8400,
+        "original_price": 13900,
+        "discount_rate": 39,
+        "rating": 4.9,
+        "review_count": 1138,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/42163?categoryId=119",
+        "description": "만두와 쫄면의 조화"
+      },
+      {
+        "rank": 11,
+        "name": "싱하 소다워터 레몬 탄산수 (350ml x 6개)",
+        "brand": null,
+        "price": 5520,
+        "original_price": 9000,
+        "discount_rate": 38,
+        "rating": 4.9,
+        "review_count": 417,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123346?categoryId=119",
+        "description": "청량하고 깔끔한 레몬맛과 톡 쏘는 맛의 탄산수"
+      },
+      {
+        "rank": 12,
+        "name": "삼양목장 유기농우유 1000mL",
+        "brand": null,
+        "price": 3720,
+        "original_price": 6100,
+        "discount_rate": 39,
+        "rating": 5.0,
+        "review_count": 19468,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/48398?categoryId=119",
+        "description": "청정지역 대관령 목장에서 키운 건강한 젖소에서 얻어낸 신선한 우유"
+      },
+      {
+        "rank": 13,
+        "name": "로만밀 통밀식빵 (420g)",
+        "brand": null,
+        "price": 2784,
+        "original_price": 3980,
+        "discount_rate": 30,
+        "rating": 4.9,
+        "review_count": 2876,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123013?categoryId=119",
+        "description": "통밀과 다양한 견과류로 만든 건강한 식빵"
+      },
+      {
+        "rank": 14,
+        "name": "우리밀 마카로니 과자(120g)",
+        "brand": null,
+        "price": 2320,
+        "original_price": 3800,
+        "discount_rate": 38,
+        "rating": 5.0,
+        "review_count": 11496,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/86098?categoryId=119",
+        "description": "우리밀로 만든 담백하고 고소한 마카로니 과자"
+      },
+      {
+        "rank": 15,
+        "name": "[특가] 휴게소간식 구운감자 (185g x 3봉)",
+        "brand": null,
+        "price": 7920,
+        "original_price": 15000,
+        "discount_rate": 47,
+        "rating": 4.9,
+        "review_count": 2360,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/35146?categoryId=119",
+        "description": "무농약 감자를 오븐에서 기름 없이 구워내 건강하게 즐기실 수 있어요~"
+      },
+      {
+        "rank": 16,
+        "name": "유기농 쌀 떡국떡 (500g X 5개)",
+        "brand": null,
+        "price": 15240,
+        "original_price": 25000,
+        "discount_rate": 39,
+        "rating": 5.0,
+        "review_count": 21475,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/35858?categoryId=119",
+        "description": "쫄깃하고 부드러운 떡국떡"
+      },
+      {
+        "rank": 17,
+        "name": "차바 코코넛워터 (310ml x 6개)",
+        "brand": null,
+        "price": 9520,
+        "original_price": 15000,
+        "discount_rate": 36,
+        "rating": 4.9,
+        "review_count": 216,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123343?categoryId=119",
+        "description": "자연에서 온 신선한 코코넛으로 만든 100% 코코넛워터"
+      },
+      {
+        "rank": 18,
+        "name": "당암 순강원도 강냉이(200g)",
+        "brand": null,
+        "price": 2872,
+        "original_price": 4700,
+        "discount_rate": 38,
+        "rating": 4.9,
+        "review_count": 23445,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/889?categoryId=119",
+        "description": "무방부제, 무사카린 국산옥수수로 고소하고 맛있는 강원도 강냉이"
+      },
+      {
+        "rank": 19,
+        "name": "차바 발렌시아 오렌지주스 (1L)",
+        "brand": null,
+        "price": 5984,
+        "original_price": 8000,
+        "discount_rate": 25,
+        "rating": 4.9,
+        "review_count": 386,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123334?categoryId=119",
+        "description": "발렌시아 오렌지 주스 100%의 건강한 과일주스"
+      },
+      {
+        "rank": 20,
+        "name": "A1 스테이크 소스 (283g)",
+        "brand": null,
+        "price": 5584,
+        "original_price": 6980,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 69,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/127926?categoryId=119",
+        "description": "160년 전통, 스테이크 소스의 대명사"
+      },
+      {
+        "rank": 21,
+        "name": "로만밀 통밀 모닝롤 (295g)",
+        "brand": null,
+        "price": 3184,
+        "original_price": 5980,
+        "discount_rate": 46,
+        "rating": 4.9,
+        "review_count": 1566,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/126088?categoryId=119",
+        "description": "통밀과 다양한 견과류로 만든 건강한 모닝롤"
+      },
+      {
+        "rank": 22,
+        "name": "짜지않은 치즈 오리지널(252g/14매)",
+        "brand": null,
+        "price": 5024,
+        "original_price": 9000,
+        "discount_rate": 44,
+        "rating": 5.0,
+        "review_count": 3212,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/76121?categoryId=119",
+        "description": "부드럽고 고소한 치즈의 풍미"
+      },
+      {
+        "rank": 23,
+        "name": "비건 상품 유기농 파사타 토마토 퓨레 (700g X 3병)",
+        "brand": null,
+        "price": 14800,
+        "original_price": 24600,
+        "discount_rate": 39,
+        "rating": 5.0,
+        "review_count": 7082,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/98430?categoryId=119",
+        "description": "풀리아산 유기농 토마토 100%, 세계 10대 슈퍼푸드 주스, 스프, 스파게티 등다양한 요리를 더 간편하고 맛있게 즐길 수 있어요"
+      },
+      {
+        "rank": 24,
+        "name": "유기농 식혜(1800ml)",
+        "brand": null,
+        "price": 6000,
+        "original_price": 7500,
+        "discount_rate": 20,
+        "rating": 4.8,
+        "review_count": 1035,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/93040?categoryId=119",
+        "description": "유기농 100% 원료만을 사용하여 유기인증 및 전통인증 받은 유기농 식혜"
+      },
+      {
+        "rank": 25,
+        "name": "우리쌀 식혜(550ml)",
+        "brand": null,
+        "price": 2560,
+        "original_price": 3200,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 1767,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/93042?categoryId=119",
+        "description": "전통방식으로 생산한 달지 않고 자극적이지 않은 식혜 고유의 풍미"
+      },
+      {
+        "rank": 26,
+        "name": "유기농밀 전병 파래+약콩 (180g)",
+        "brand": null,
+        "price": 2640,
+        "original_price": 5400,
+        "discount_rate": 51,
+        "rating": 4.9,
+        "review_count": 5603,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/2914?categoryId=119",
+        "description": "은은하게 느껴지는 짭조름하고 고소한 향"
+      },
+      {
+        "rank": 27,
+        "name": "통곡물 그래놀라 (300g)",
+        "brand": null,
+        "price": 7760,
+        "original_price": 13000,
+        "discount_rate": 40,
+        "rating": 5.0,
+        "review_count": 4958,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/47814?categoryId=119",
+        "description": "튀기지 않고 오븐에 구운 건강한 그래놀라"
+      },
+      {
+        "rank": 28,
+        "name": "슈퍼너츠 100% 피넛버터 스무스(460g)",
+        "brand": null,
+        "price": 11520,
+        "original_price": 16000,
+        "discount_rate": 28,
+        "rating": 4.9,
+        "review_count": 404,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/108242?categoryId=119",
+        "description": "입안 가득 부드럽게 퍼지는 고소함"
+      },
+      {
+        "rank": 29,
+        "name": "우리쌀 떡국떡 (500g X 1개)",
+        "brand": null,
+        "price": 2640,
+        "original_price": 4800,
+        "discount_rate": 45,
+        "rating": 5.0,
+        "review_count": 17895,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/64270?categoryId=119",
+        "description": "국내산 쌀과 소금을 사용하여 더욱 맛있게 즐기실 수 있는 떡국 떡"
+      },
+      {
+        "rank": 30,
+        "name": "맛있는 한우 물만두 (360g X 2개)",
+        "brand": null,
+        "price": 8736,
+        "original_price": 13000,
+        "discount_rate": 32,
+        "rating": 4.9,
+        "review_count": 1094,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/102777?categoryId=119",
+        "description": "촉촉한 만두피 안에 무항생제 한우와 한돈으로 맛을 낸 건강한 만두"
+      },
+      {
+        "rank": 31,
+        "name": "우리밀 당암 찹쌀 약과(40g×10입)",
+        "brand": null,
+        "price": 5120,
+        "original_price": 9000,
+        "discount_rate": 43,
+        "rating": 4.9,
+        "review_count": 8608,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/2724?categoryId=119",
+        "description": "우리밀로 만든 영양간식"
+      },
+      {
+        "rank": 32,
+        "name": "임실치즈마을 프로바이오 요거트 (120mlX3개, 플레인 | 스트로베리 | 블루베리)",
+        "brand": null,
+        "price": 4560,
+        "original_price": 6900,
+        "discount_rate": 33,
+        "rating": 5.0,
+        "review_count": 4312,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/48586?categoryId=119",
+        "description": "농후발효유로 챙기는 내몸속 이너뷰티"
+      },
+      {
+        "rank": 33,
+        "name": "참 맛있는 국물떡볶이 (410g)",
+        "brand": null,
+        "price": 4720,
+        "original_price": 6900,
+        "discount_rate": 31,
+        "rating": 4.8,
+        "review_count": 3366,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/5734?categoryId=119",
+        "description": "우리쌀로 만든 떡과 매콤달콤 소스의 맛있는 조합"
+      },
+      {
+        "rank": 34,
+        "name": "호정가 우리밀 단호박 약과 (280g x 1개)",
+        "brand": null,
+        "price": 3920,
+        "original_price": 6200,
+        "discount_rate": 36,
+        "rating": 4.9,
+        "review_count": 2021,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/93105?categoryId=119",
+        "description": "국산 단호박과 쌀조청을 넣어 달콤하고 쫀득한"
+      },
+      {
+        "rank": 35,
+        "name": "맛있는 한우 왕교자 만두 (320g X 3개)",
+        "brand": null,
+        "price": 10960,
+        "original_price": 18000,
+        "discount_rate": 39,
+        "rating": 4.9,
+        "review_count": 961,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/102778?categoryId=119",
+        "description": "쫄깃하고 촉촉한 만두피에 무항생제 한우와 한돈, 국내산 야채로 맛있게"
+      },
+      {
+        "rank": 36,
+        "name": "차바 복숭아망고 주스 1L",
+        "brand": null,
+        "price": 4784,
+        "original_price": 6500,
+        "discount_rate": 26,
+        "rating": 4.9,
+        "review_count": 199,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123341?categoryId=119",
+        "description": "복숭아와 망고 본연의 맛을 담아 달콤한 맛 건강한 과일주스"
+      },
+      {
+        "rank": 37,
+        "name": "싱하 소다워터 탄산수 (325ml x 6개)",
+        "brand": null,
+        "price": 4320,
+        "original_price": 9000,
+        "discount_rate": 52,
+        "rating": 4.9,
+        "review_count": 916,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123345?categoryId=119",
+        "description": "오랫동안 유지되는 강한 탄산으로 차별화된 탄산수"
+      },
+      {
+        "rank": 38,
+        "name": "수제 단호박 설기떡(90g*5입)",
+        "brand": null,
+        "price": 6000,
+        "original_price": 10000,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 3574,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/7937?categoryId=119",
+        "description": "고소하고 달콤한 맛과 촉촉함을 즐기실 수 있는"
+      },
+      {
+        "rank": 39,
+        "name": "미니 후레쉬 생모짜렐라 치즈 ( 75g x 1개)",
+        "brand": null,
+        "price": 3600,
+        "original_price": 6000,
+        "discount_rate": 40,
+        "rating": 4.9,
+        "review_count": 4250,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/95664?categoryId=119",
+        "description": "신선함이 느껴지는 부드럽고 담백한 치즈"
+      },
+      {
+        "rank": 40,
+        "name": "차바 코코넛스무디 (310ml x 6개)",
+        "brand": null,
+        "price": 9520,
+        "original_price": 15000,
+        "discount_rate": 36,
+        "rating": 4.9,
+        "review_count": 184,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123344?categoryId=119",
+        "description": "코코넛워터와 코코넛밀크의 완벽한 조화"
+      },
+      {
+        "rank": 41,
+        "name": "차바 감귤 주스 (1L)",
+        "brand": null,
+        "price": 5984,
+        "original_price": 8000,
+        "discount_rate": 25,
+        "rating": 5.0,
+        "review_count": 91,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123333?categoryId=119",
+        "description": "감귤주스와 감귤 과립으로 느끼는 건강한 과일주스"
+      },
+      {
+        "rank": 42,
+        "name": "차바 코코넛워터 (1L)",
+        "brand": null,
+        "price": 4784,
+        "original_price": 6500,
+        "discount_rate": 26,
+        "rating": 4.9,
+        "review_count": 300,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/123342?categoryId=119",
+        "description": "자연에서 온 신선한 코코넛으로 만든 100% 코코넛워터"
+      },
+      {
+        "rank": 43,
+        "name": "유기농 현미로 만든 떡국떡 (500g X 5개)",
+        "brand": null,
+        "price": 15840,
+        "original_price": 26000,
+        "discount_rate": 39,
+        "rating": 5.0,
+        "review_count": 12312,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/108096?categoryId=119",
+        "description": "유기농 국내산 현미로 만들어 더 고소한 떡국떡"
+      },
+      {
+        "rank": 44,
+        "name": "차바 토마토 100% 주스 1L",
+        "brand": null,
+        "price": 4784,
+        "original_price": 6500,
+        "discount_rate": 26,
+        "rating": 4.9,
+        "review_count": 430,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/125473?categoryId=119",
+        "description": "토마토 100%의 건강한 과일주스"
+      },
+      {
+        "rank": 45,
+        "name": "후레쉬 생모짜렐라 치즈 (125g x 1개)",
+        "brand": null,
+        "price": 4720,
+        "original_price": 7500,
+        "discount_rate": 37,
+        "rating": 4.9,
+        "review_count": 2471,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/95663?categoryId=119",
+        "description": "신선함이 느껴지는 부드럽고 담백한 치즈"
+      },
+      {
+        "rank": 46,
+        "name": "[창화당] 모듬딤섬(300g)",
+        "brand": null,
+        "price": 9520,
+        "original_price": 11900,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 561,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/98568?categoryId=119",
+        "description": "샤오롱바오, 쇼마이, 하가우를 한 번에 맛볼 수 있는"
+      },
+      {
+        "rank": 47,
+        "name": "부드러운 플레인 크림치즈",
+        "brand": null,
+        "price": 2800,
+        "original_price": 4000,
+        "discount_rate": 30,
+        "rating": 5.0,
+        "review_count": 15711,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/38155?categoryId=119",
+        "description": "산뜻하고 고소한 향미가 매력적인 크림치즈 크리미하고 촉촉한 질감으로 입안에서 사르르"
+      },
+      {
+        "rank": 48,
+        "name": "단호박 쌀 파운드케이크 (105g x 1개)",
+        "brand": null,
+        "price": 3440,
+        "original_price": 4900,
+        "discount_rate": 29,
+        "rating": 4.8,
+        "review_count": 1897,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/104226?categoryId=119",
+        "description": "깨끗한 재료로 만든 순수한 단호박 케이크"
+      },
+      {
+        "rank": 49,
+        "name": "[리뉴얼] 우리밀 갈비만두(560g)",
+        "brand": null,
+        "price": 7040,
+        "original_price": 12600,
+        "discount_rate": 44,
+        "rating": 4.9,
+        "review_count": 1307,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/66059?categoryId=119",
+        "description": "전통방식 그대로 신선한 재료로 정성을 담아 만들었습니다."
+      },
+      {
+        "rank": 50,
+        "name": "이장님 냉동딸기 1kg",
+        "brand": null,
+        "price": 9120,
+        "original_price": 16000,
+        "discount_rate": 43,
+        "rating": 4.9,
+        "review_count": 3438,
+        "tags": [
+          "냉동"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/56333?categoryId=119",
+        "description": "아무것도 첨가하지 않은 100% 국내산 논산딸기"
+      },
+      {
+        "rank": 51,
+        "name": "[대용량]더단백 드링크 초코 (250ml*18개)",
+        "brand": null,
+        "price": 23040,
+        "original_price": 45900,
+        "discount_rate": 49,
+        "rating": 5.0,
+        "review_count": 399,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/126557?categoryId=119",
+        "description": "단백질 20g이 함유된 맛있는 단백질 음료"
+      },
+      {
+        "rank": 52,
+        "name": "[존쿡델리미트] LESS 잠봉(100g)",
+        "brand": null,
+        "price": 6392,
+        "original_price": 10900,
+        "discount_rate": 41,
+        "rating": 4.9,
+        "review_count": 2071,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/24263?categoryId=119",
+        "description": "최소한의 재료를 넣어 고기 본연의 맛을 살린 프랑스식 수제햄"
+      },
+      {
+        "rank": 53,
+        "name": "황동판에 구운 현미누룽지 (500g)",
+        "brand": null,
+        "price": 5584,
+        "original_price": 12000,
+        "discount_rate": 53,
+        "rating": 4.9,
+        "review_count": 1866,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/119903?categoryId=119",
+        "description": "쌀눈이 살아있고 얇게 구워내어 바삭함 식감과 구수한 맛이 일품인 현미 누룽지"
+      },
+      {
+        "rank": 54,
+        "name": "[8無] 햄스테드 유기농 페퍼민트&스피아민트 (1.5g x 20티백)",
+        "brand": null,
+        "price": 11900,
+        "original_price": 11900,
+        "discount_rate": 0,
+        "rating": 4.9,
+        "review_count": 1022,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/59392?categoryId=119",
+        "description": "플라스틱 프리, Demeter 유기농, 공정무역 인증받은 영국에서 온 유기농 허브차"
+      },
+      {
+        "rank": 55,
+        "name": "[8無] 햄스테드 유기농 카모마일 (1.25g x 20티백)",
+        "brand": null,
+        "price": 11890,
+        "original_price": 11900,
+        "discount_rate": 0,
+        "rating": 5.0,
+        "review_count": 1378,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/59391?categoryId=119",
+        "description": "플라스틱 프리, EU 유기농 인증받은 영국에서 온 유기농 허브차"
+      },
+      {
+        "rank": 56,
+        "name": "[8無] 햄스테드 유기농 레몬&진저 (1.5g x 20티백)",
+        "brand": null,
+        "price": 10400,
+        "original_price": 11900,
+        "discount_rate": 12,
+        "rating": 4.9,
+        "review_count": 1186,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/59394?categoryId=119",
+        "description": "플라스틱 프리, 까다로운 Demeter 유기농 인증받은 영국에서 온 유기농 허브차"
+      },
+      {
+        "rank": 57,
+        "name": "강훈목장 수제 요거트 블루베리(500ml)",
+        "brand": null,
+        "price": 4640,
+        "original_price": 5800,
+        "discount_rate": 20,
+        "rating": 4.9,
+        "review_count": 5419,
+        "tags": [
+          "냉장"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/67002?categoryId=119",
+        "description": "과일을 그대로 갈아 넣은 식감이 살아 있는 요거트"
+      },
+      {
+        "rank": 58,
+        "name": "동물복지 구운 유정란 4구(172g이상)",
+        "brand": null,
+        "price": 2560,
+        "original_price": 5600,
+        "discount_rate": 54,
+        "rating": 4.9,
+        "review_count": 1106,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/104621?categoryId=119",
+        "description": "맥반석에 구워 더 담백하며 고소하고 쫄깃한 프리미엄 영양간식 구운란"
+      },
+      {
+        "rank": 59,
+        "name": "천하장사 오리지널 (448g)",
+        "brand": null,
+        "price": 6480,
+        "original_price": 8500,
+        "discount_rate": 23,
+        "rating": 4.9,
+        "review_count": 991,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/91010?categoryId=119",
+        "description": "남녀노소 누구나 좋아하는 대한민국 1등 간식 소시지"
+      },
+      {
+        "rank": 60,
+        "name": "데라리타 아몬드칩 그릴드스위트콘맛 (25g x 5개)",
+        "brand": null,
+        "price": 5440,
+        "original_price": 15000,
+        "discount_rate": 63,
+        "rating": 4.9,
+        "review_count": 630,
+        "tags": [
+          "실온"
+        ],
+        "url": "https://www.oasis.co.kr/product/detail/92931?categoryId=119",
+        "description": "천연 재료로만 만든 건강한 간식"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "trend-product-scout": {
+      "command": "C:\\dev\\trend-product-scout-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\dev\\trend-product-scout-mcp\\src\\server.py"
+      ]
+    }
+  }
+}

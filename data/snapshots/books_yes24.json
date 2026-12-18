@@ -1,0 +1,419 @@
+{
+  "key": "books_yes24",
+  "captured_at": "2026-12-18T20:34:58+09:00",
+  "source_url": "https://www.yes24.com/Product/Category/BestSeller?CategoryNumber=001",
+  "payload": {
+    "category": "books",
+    "label": "도서",
+    "rating_scale": 10.0,
+    "updated_at": null,
+    "products": [
+      {
+        "rank": 1,
+        "name": "서늘한 대화",
+        "brand": "어크로스",
+        "author": "정재승",
+        "subtitle": "인공지능이 인간의 자리에 들어온 뒤, 우리에게 남겨진 질문들",
+        "price": 19800,
+        "original_price": 22000,
+        "discount_rate": 10,
+        "rating": 9.7,
+        "review_count": 127,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/197648352",
+        "description": "인공지능이 인간의 자리에 들어온 뒤, 우리에게 남겨진 질문들"
+      },
+      {
+        "rank": 2,
+        "name": "2027 큰별쌤 최태성 한국사능력검정시험 심화(1·2·3급) 상",
+        "brand": "비상교육",
+        "author": "최태성",
+        "subtitle": null,
+        "price": 17100,
+        "original_price": 19000,
+        "discount_rate": 10,
+        "rating": 9.8,
+        "review_count": 13,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/202621104",
+        "description": null
+      },
+      {
+        "rank": 3,
+        "name": "2027 큰별쌤 최태성 한국사능력검정시험 심화(1·2·3급) 하",
+        "brand": "비상교육",
+        "author": "최태성",
+        "subtitle": null,
+        "price": 16650,
+        "original_price": 18500,
+        "discount_rate": 10,
+        "rating": 9.7,
+        "review_count": 6,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/202621205",
+        "description": null
+      },
+      {
+        "rank": 4,
+        "name": "싯다르타",
+        "brand": "민음사",
+        "author": "헤르만 헤세 저/ 박병덕 역",
+        "subtitle": null,
+        "price": 7200,
+        "original_price": 8000,
+        "discount_rate": 10,
+        "rating": 9.4,
+        "review_count": 1232,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/257435",
+        "description": null
+      },
+      {
+        "rank": 5,
+        "name": "모순",
+        "brand": "쓰다",
+        "author": "양귀자",
+        "subtitle": "양귀자 장편소설",
+        "price": 11700,
+        "original_price": 13000,
+        "discount_rate": 10,
+        "rating": 9.5,
+        "review_count": 3030,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/8759796",
+        "description": "양귀자 장편소설"
+      },
+      {
+        "rank": 6,
+        "name": "가호",
+        "brand": "문학동네",
+        "author": "무라카미 하루키 저/ 홍은주 역",
+        "subtitle": null,
+        "price": 16650,
+        "original_price": 18500,
+        "discount_rate": 10,
+        "rating": 8.8,
+        "review_count": 430,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/197068949",
+        "description": null
+      },
+      {
+        "rank": 7,
+        "name": "마음의 어휘력",
+        "brand": "페이지2북스",
+        "author": "조아란 , 권희 , 이정윤",
+        "subtitle": "언어의 한계를 넘어 마음의 세계를 넓히는 일주일 단어 수업",
+        "price": 15120,
+        "original_price": 16800,
+        "discount_rate": 10,
+        "rating": 9.6,
+        "review_count": 136,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/195028168",
+        "description": "언어의 한계를 넘어 마음의 세계를 넓히는 일주일 단어 수업"
+      },
+      {
+        "rank": 8,
+        "name": "공부의 종말",
+        "brand": "부키",
+        "author": "로랑 알렉상드르 , 올리비에 바보 저/ 조민영 역",
+        "subtitle": "AI와 지능 외주화 시대, 미래를 위해 어떻게 배워야 하는가",
+        "price": 19800,
+        "original_price": 22000,
+        "discount_rate": 10,
+        "rating": 9.5,
+        "review_count": 63,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/199833174",
+        "description": "AI와 지능 외주화 시대, 미래를 위해 어떻게 배워야 하는가"
+      },
+      {
+        "rank": 9,
+        "name": "세네카, 오늘을 빼앗기고 있는 당신에게",
+        "brand": "논픽션",
+        "author": "루키우스 안나이우스 세네카 저/ 하와이 대저택 편역",
+        "subtitle": null,
+        "price": 16200,
+        "original_price": 18000,
+        "discount_rate": 10,
+        "rating": 8.4,
+        "review_count": 392,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/192474512",
+        "description": null
+      },
+      {
+        "rank": 10,
+        "name": "데미안",
+        "brand": "민음사",
+        "author": "헤르만 헤세 저/ 전영애 역",
+        "subtitle": null,
+        "price": 7200,
+        "original_price": 8000,
+        "discount_rate": 10,
+        "rating": 9.3,
+        "review_count": 1474,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/176787",
+        "description": null
+      },
+      {
+        "rank": 11,
+        "name": "365일 세계 미술관 도슨트 투어",
+        "brand": "현대지성",
+        "author": "최상운",
+        "subtitle": "파리 루브르부터 뉴욕 MoMA까지 여권 없이 떠나는 15개 미술관 여행",
+        "price": 25200,
+        "original_price": 28000,
+        "discount_rate": 10,
+        "rating": 9.9,
+        "review_count": 56,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/199210724",
+        "description": "파리 루브르부터 뉴욕 MoMA까지 여권 없이 떠나는 15개 미술관 여행"
+      },
+      {
+        "rank": 12,
+        "name": "2027 큰별쌤 최태성 시대별 기출문제집 한국사능력검정시험 심화(1·2·3급)",
+        "brand": "비상교육",
+        "author": "최태성",
+        "subtitle": null,
+        "price": 17730,
+        "original_price": 19700,
+        "discount_rate": 10,
+        "rating": 10.0,
+        "review_count": 1,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/202621795",
+        "description": null
+      },
+      {
+        "rank": 13,
+        "name": "쇼펜하우어 인생수업 (30만 부 기념 개정증보판)",
+        "brand": "하이스트",
+        "author": "아르투어 쇼펜하우어 저/ 김지민 편",
+        "subtitle": "한 번뿐인 삶 이렇게 살아라",
+        "price": 15750,
+        "original_price": 17500,
+        "discount_rate": 10,
+        "rating": 8.9,
+        "review_count": 340,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/125085536",
+        "description": "한 번뿐인 삶 이렇게 살아라"
+      },
+      {
+        "rank": 14,
+        "name": "브람스를 좋아하세요...",
+        "brand": "민음사",
+        "author": "프랑수아즈 사강 저/ 김남주 역",
+        "subtitle": null,
+        "price": 9000,
+        "original_price": 10000,
+        "discount_rate": 10,
+        "rating": 9.1,
+        "review_count": 1141,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/2950700",
+        "description": null
+      },
+      {
+        "rank": 15,
+        "name": "트렌드 코리아 2027",
+        "brand": "미래의창",
+        "author": "김난도 , 전미영 , 최지혜 , 권정윤 , 한다혜 저 외 8명 정보 더 보기/감추기",
+        "subtitle": "2027 대한민국 소비트렌드 전망",
+        "price": 19800,
+        "original_price": 22000,
+        "discount_rate": 10,
+        "rating": 9.5,
+        "review_count": 253,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/195842609",
+        "description": "2027 대한민국 소비트렌드 전망"
+      },
+      {
+        "rank": 16,
+        "name": "프로젝트 헤일메리",
+        "brand": "알에이치코리아(RHK)",
+        "author": "앤디 위어 저/ 강동혁 역",
+        "subtitle": null,
+        "price": 19800,
+        "original_price": 22000,
+        "discount_rate": 10,
+        "rating": 9.7,
+        "review_count": 1961,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/101375755",
+        "description": null
+      },
+      {
+        "rank": 17,
+        "name": "옥스브리지의 철학 수업",
+        "brand": "상상스퀘어",
+        "author": "고요엘",
+        "subtitle": "정답이 없는 문제 앞에서 무너지지 않는 법",
+        "price": 25200,
+        "original_price": 28000,
+        "discount_rate": 10,
+        "rating": 9.6,
+        "review_count": 90,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/195225852",
+        "description": "정답이 없는 문제 앞에서 무너지지 않는 법"
+      },
+      {
+        "rank": 18,
+        "name": "흔한남매 24",
+        "brand": "미래엔아이세움",
+        "author": "흔한남매 원저/ 백난도 글/ 유난희 그림/ 흔한컴퍼니",
+        "subtitle": null,
+        "price": 15120,
+        "original_price": 16800,
+        "discount_rate": 10,
+        "rating": 10.0,
+        "review_count": 4,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/203927306",
+        "description": null
+      },
+      {
+        "rank": 19,
+        "name": "한국사 이상현상 연구원",
+        "brand": "다이브",
+        "author": "최인서",
+        "subtitle": null,
+        "price": 19800,
+        "original_price": 22000,
+        "discount_rate": 10,
+        "rating": 9.3,
+        "review_count": 219,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/195265894",
+        "description": null
+      },
+      {
+        "rank": 20,
+        "name": "ETS 토익 정기시험 기출문제집 1000 Vol. 5 RC",
+        "brand": "YBM(와이비엠)",
+        "author": "ETS",
+        "subtitle": null,
+        "price": 19800,
+        "original_price": 22000,
+        "discount_rate": 10,
+        "rating": 9.8,
+        "review_count": 227,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/168776448",
+        "description": null
+      },
+      {
+        "rank": 21,
+        "name": "아주 작은 습관의 힘 (50만 부 기념 스페셜 에디션)",
+        "brand": "비즈니스북스",
+        "author": "제임스 클리어 저/ 이한이 역",
+        "subtitle": "최고의 변화는 어떻게 만들어지는가",
+        "price": 16200,
+        "original_price": 18000,
+        "discount_rate": 10,
+        "rating": 9.4,
+        "review_count": 1175,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/69655504",
+        "description": "최고의 변화는 어떻게 만들어지는가"
+      },
+      {
+        "rank": 22,
+        "name": "인생을 위한 최소한의 생각",
+        "brand": "상상스퀘어",
+        "author": "신영준 , 고영성",
+        "subtitle": null,
+        "price": 17820,
+        "original_price": 19800,
+        "discount_rate": 10,
+        "rating": 9.3,
+        "review_count": 286,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/177044720",
+        "description": null
+      },
+      {
+        "rank": 23,
+        "name": "니체의 초월자",
+        "brand": "히읏",
+        "author": "프리드리히 니체 저/ 김철 편역",
+        "subtitle": null,
+        "price": 15210,
+        "original_price": 16900,
+        "discount_rate": 10,
+        "rating": 9.6,
+        "review_count": 334,
+        "tags": [
+          "도서"
+        ],
+        "url": "https://www.yes24.com/product/goods/161401496",
+        "description": null
+      },
+      {
+        "rank": 24,
+        "name": "ETS 토익 정기시험 기출문제집 1000 Vol. 5 LC",
+        "brand": "YBM(와이비엠)",
+        "author": "ETS",
+        "subtitle": null,
+        "price": 19800,
+        "original_price": 22000,
+        "discount_rate": 10,
+        "rating": 9.9,
+        "review_count": 211,
+        "tags": [],
+        "url": "https://www.yes24.com/product/goods/168776455",
+        "description": null
+      }
+    ]
+  }
+}

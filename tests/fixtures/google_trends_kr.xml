@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ht="https://trends.google.com/trending/rss" version="2.0">
+	<channel>
+		<title>Daily Search Trends</title>
+		<description>Recent searches</description>
+		<link>https://trends.google.com/trending/rss?geo=KR</link>
+		<atom:link href="https://trends.google.com/trending/rss?geo=KR" rel="self" type="application/rss+xml"/>
+		<item>
+			<title>kbs</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=KR</link>
+			<pubDate>Fri, 18 Dec 2026 02:00:00 -0800</pubDate>
+			<ht:picture/>
+			<ht:picture_source/>
+		</item>
+		<item>
+			<title>박동원</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=KR</link>
+			<pubDate>Fri, 18 Dec 2026 01:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U</ht:picture>
+			<ht:picture_source>Chosunbiz</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>&apos;아무리 GG 포수 있다지만&apos; FA 최재훈, 장기전 불가피? 한화도 베테랑은 필요한데</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://biz.chosun.com/sports/baseball/2026/12/18/GM3DQZJUGRSWKYTFGZQTENRQGY/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U</ht:news_item_picture>
+				<ht:news_item_source>Chosunbiz</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>박동원, LG 단독 입찰 중론 맞지만... 업계의 다른 시선 &quot;진심을 보는 선수, 금액 낮아도 옮길 수도&quot;</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.mt.co.kr/sports/2026/12/17/2026121618114252808</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcMbJrMGvaWipIuC_WVJZCRLAUi_ss3nuE_sYS1h76Ams4xABmBIgm4lOUgvg</ht:news_item_picture>
+				<ht:news_item_source>머니투데이</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>서울 전역·경기 12곳 토허제 6개월 연장, 커뮤니티 반응</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.sisamagazine.co.kr/hot/25098732-b770-47d0-9551-9fbb7baa0b19</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzl2eww2ZBYUaxqd4ua4kpDq5jLzRJiaQWXdmgUjXGViVGW1gnCNRpCzKrFCw</ht:news_item_picture>
+				<ht:news_item_source>시사매거진</ht:news_item_source>
+			</ht:news_item>
+		</item>
+	</channel>
+</rss>

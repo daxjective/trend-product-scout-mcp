@@ -1,0 +1,394 @@
+{
+  "key": "beauty_hwahae",
+  "captured_at": "2026-12-18T20:34:53+09:00",
+  "source_url": "https://www.hwahae.co.kr/rankings",
+  "payload": {
+    "category": "beauty",
+    "label": "뷰티",
+    "rating_scale": 5.0,
+    "updated_at": "2026-12-18T05:00:00+09:00",
+    "updated_text": "2026.12.18. 업데이트",
+    "products": [
+      {
+        "rank": 1,
+        "name": "펩타이드 3엑스 모공톡스 탄력 앰플",
+        "brand": "일소",
+        "price": 19900,
+        "original_price": null,
+        "discount_rate": 28,
+        "rating": 4,
+        "review_count": 11,
+        "tags": [
+          "자극없는",
+          "블랙헤드없어지는",
+          "산뜻한"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2203825",
+        "rank_delta": 2,
+        "is_new": false,
+        "description": "펩타이드 3엑스 모공톡스 탄력 앰플 30ml"
+      },
+      {
+        "rank": 2,
+        "name": "아임피토 비타민 마스크",
+        "brand": "리더스",
+        "price": 10900,
+        "original_price": null,
+        "discount_rate": 63,
+        "rating": 4.81,
+        "review_count": 16,
+        "tags": [
+          "브리이트닝효과있는",
+          "미백효과가있는",
+          "따갑지않은"
+        ],
+        "url": "https://www.hwahae.co.kr/products/1974862",
+        "rank_delta": 0,
+        "is_new": false,
+        "description": "[미백/생기] 아임피토 비타민 마스크 10매"
+      },
+      {
+        "rank": 3,
+        "name": "아미노산 크림",
+        "brand": "딕셔니스트",
+        "price": 33000,
+        "original_price": null,
+        "discount_rate": 56,
+        "rating": 4.65,
+        "review_count": 2047,
+        "tags": [
+          "리치하지않은",
+          "속건조에효과있는",
+          "보습잘되는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2060941",
+        "rank_delta": -2,
+        "is_new": false,
+        "description": "아미노산 크림 50ml 더블세트"
+      },
+      {
+        "rank": 4,
+        "name": "아토베리어365 크림",
+        "brand": "에스트라",
+        "price": 69500,
+        "original_price": null,
+        "discount_rate": 29,
+        "rating": 4.68,
+        "review_count": 19816,
+        "tags": [
+          "피부강화되는",
+          "알갱이있는",
+          "속건조에효과있는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2078467",
+        "rank_delta": 0,
+        "is_new": false,
+        "description": "아토베리어365 크림 80ml 3개(+크림30ml+로션30ml 증정)"
+      },
+      {
+        "rank": 5,
+        "name": "엑소좀 스쿠알 톡스 모이스처라이징 크림",
+        "brand": "아포테",
+        "price": 38000,
+        "original_price": null,
+        "discount_rate": 0,
+        "rating": 4.67,
+        "review_count": 199,
+        "tags": [
+          "보습잘되는",
+          "잘발리는",
+          "편안해지는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2142861",
+        "rank_delta": 2,
+        "is_new": false,
+        "description": "엑소좀 스쿠알톡스 모이스처라이징 크림"
+      },
+      {
+        "rank": 6,
+        "name": "실크글로우 리뉴얼 부스터 앰플",
+        "brand": "킨뮬러",
+        "price": 55000,
+        "original_price": null,
+        "discount_rate": null,
+        "rating": 4.6,
+        "review_count": 65,
+        "tags": [
+          "쫀득한",
+          "매끄러운",
+          "끈적하지않은"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2210659",
+        "rank_delta": 0,
+        "is_new": false,
+        "description": null
+      },
+      {
+        "rank": 7,
+        "name": "더 비타민씨 13 세럼",
+        "brand": "코스알엑스",
+        "price": 11700,
+        "original_price": null,
+        "discount_rate": 35,
+        "rating": 4.44,
+        "review_count": 720,
+        "tags": [
+          "자극없는",
+          "피부톤이개선되는",
+          "미백효과가있는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2016788",
+        "rank_delta": -2,
+        "is_new": false,
+        "description": "더 비타민씨 13 세럼 20ml"
+      },
+      {
+        "rank": 8,
+        "name": "시어버터 앤 코코넛 핸드크림",
+        "brand": "벤튼",
+        "price": 11300,
+        "original_price": null,
+        "discount_rate": 43,
+        "rating": 4.57,
+        "review_count": 2354,
+        "tags": [
+          "코코넛향나는",
+          "리치한",
+          "잘발리는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/1788583",
+        "rank_delta": 0,
+        "is_new": false,
+        "description": "[only화해] 시어버터 앤 코코넛 핸드크림 50g (2개)"
+      },
+      {
+        "rank": 9,
+        "name": "다이브인 저분자 히알루론산 세럼",
+        "brand": "토리든",
+        "price": 26900,
+        "original_price": null,
+        "discount_rate": 38,
+        "rating": 4.73,
+        "review_count": 88057,
+        "tags": [
+          "수분있는",
+          "잘발리는",
+          "흡수잘되는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2205251",
+        "rank_delta": 2,
+        "is_new": false,
+        "description": "[only화해][NEW]다이브인 히알루론산 세럼100ml 기획(+토너50ml+수딩20ml)"
+      },
+      {
+        "rank": 10,
+        "name": "아쿠아 오아시스 토너",
+        "brand": "에스네이처",
+        "price": 18600,
+        "original_price": null,
+        "discount_rate": 64,
+        "rating": 4.75,
+        "review_count": 30255,
+        "tags": [
+          "잘발리는",
+          "각질제거잘되는",
+          "끈적하지않은"
+        ],
+        "url": "https://www.hwahae.co.kr/products/1950255",
+        "rank_delta": 2,
+        "is_new": false,
+        "description": "[only화해] 아쿠아 오아시스 토너 300ml 더블 기획 (+화장솜)"
+      },
+      {
+        "rank": 11,
+        "name": "아쿠아 스쿠알란 수분크림",
+        "brand": "에스네이처",
+        "price": 29900,
+        "original_price": null,
+        "discount_rate": 60,
+        "rating": 4.59,
+        "review_count": 44658,
+        "tags": [
+          "윤기나는",
+          "속건조에효과있는",
+          "밀림없는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/1889139",
+        "rank_delta": 2,
+        "is_new": false,
+        "description": "[only화해] 아쿠아 스쿠알란 수분크림 80ml 더블+세럼 10ml 세트"
+      },
+      {
+        "rank": 12,
+        "name": "아보카도 아이크림",
+        "brand": "마티나겝하르트",
+        "price": 8900,
+        "original_price": null,
+        "discount_rate": 74,
+        "rating": 4.35,
+        "review_count": 9453,
+        "tags": [
+          "주름없어지는",
+          "리치한",
+          "보습잘되는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/1818934",
+        "rank_delta": -2,
+        "is_new": false,
+        "description": "[유통기한: 27.05.12] 아보카도 아이크림 15ml (jar)타입"
+      },
+      {
+        "rank": 13,
+        "name": "마일드 고보습 세라마이드 크림",
+        "brand": "나드",
+        "price": 11900,
+        "original_price": null,
+        "discount_rate": 48,
+        "rating": 4.49,
+        "review_count": 676,
+        "tags": [
+          "보습잘되는",
+          "리치한",
+          "수분있는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/1927706",
+        "rank_delta": -4,
+        "is_new": false,
+        "description": "마일드 고보습 세라마이드 크림 160ml"
+      },
+      {
+        "rank": 14,
+        "name": "다이브인 저분자 히알루론산 토너",
+        "brand": "토리든",
+        "price": 19900,
+        "original_price": null,
+        "discount_rate": 52,
+        "rating": 4.81,
+        "review_count": 37362,
+        "tags": [
+          "흡수잘되는",
+          "자극없는",
+          "수분있는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2206999",
+        "rank_delta": 3,
+        "is_new": false,
+        "description": "[only화해] [NEW]다이브인 히알루론산 토너 300ml 더블기획(+수딩크림 20ml)"
+      },
+      {
+        "rank": 15,
+        "name": "로열허니 프로폴리스 인리치 에센스",
+        "brand": "스킨푸드",
+        "price": 32000,
+        "original_price": null,
+        "discount_rate": 50,
+        "rating": 4.43,
+        "review_count": 4337,
+        "tags": [
+          "속건조에효과있는",
+          "쫀득한",
+          "보습잘되는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/1790690",
+        "rank_delta": 3,
+        "is_new": false,
+        "description": "[only화해] 로열허니 에센스 50ml 1+1 (+에센스14ml*4개+허니마스크 2매)"
+      },
+      {
+        "rank": 16,
+        "name": "PDRN 히알루론산 캡슐 100 세럼",
+        "brand": "아누아",
+        "price": 23500,
+        "original_price": null,
+        "discount_rate": 60,
+        "rating": 4.61,
+        "review_count": 13213,
+        "tags": [
+          "윤기나는",
+          "속건조에효과있는",
+          "쫀득한"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2113285",
+        "rank_delta": -2,
+        "is_new": false,
+        "description": "[only화해] 피디알엔 캡슐 100 세럼 50ml 대용량 기획(+크림 10ml)"
+      },
+      {
+        "rank": 17,
+        "name": "녹두 약산성 클렌징폼",
+        "brand": "비플레인",
+        "price": 24800,
+        "original_price": null,
+        "discount_rate": 38,
+        "rating": 4.63,
+        "review_count": 52030,
+        "tags": [
+          "알갱이있는",
+          "각질제거잘되는",
+          "미끌거리지않는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/1918760",
+        "rank_delta": -2,
+        "is_new": false,
+        "description": "[only화해] 녹두 약산성 클렌징폼 120ml 더블기획 (+20ml 증정/총 260ml)"
+      },
+      {
+        "rank": 18,
+        "name": "히알루론 장벽 크림",
+        "brand": "마이아비스",
+        "price": 19200,
+        "original_price": null,
+        "discount_rate": 60,
+        "rating": 4.82,
+        "review_count": 22,
+        "tags": [
+          "수분있는",
+          "잘발리는",
+          "보습잘되는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2185090",
+        "rank_delta": 2,
+        "is_new": false,
+        "description": "[only화해] 히알루론 장벽 크림 50ml 더블기획 (+세럼 50ml 증정)"
+      },
+      {
+        "rank": 19,
+        "name": "리얼 히알루로닉 블루 100 앰플",
+        "brand": "웰라쥬",
+        "price": 32400,
+        "original_price": null,
+        "discount_rate": 37,
+        "rating": 4.65,
+        "review_count": 34992,
+        "tags": [
+          "속건조에효과있는",
+          "가벼운",
+          "끈적하지않은"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2153055",
+        "rank_delta": -3,
+        "is_new": false,
+        "description": "[only화해] 리얼 히알루로닉 블루100앰플 기획(100ml+60ml리필+마스크팩)"
+      },
+      {
+        "rank": 20,
+        "name": "쌀겨수 딥 클렌징 티슈",
+        "brand": "벨포",
+        "price": 8900,
+        "original_price": null,
+        "discount_rate": 34,
+        "rating": 4.65,
+        "review_count": 162,
+        "tags": [
+          "보습잘되는",
+          "자극없는",
+          "수분있는"
+        ],
+        "url": "https://www.hwahae.co.kr/products/2189794",
+        "rank_delta": 2,
+        "is_new": false,
+        "description": "저자극 쌀겨수 딥 클렌징 티슈 20매 3개입"
+      }
+    ]
+  }
+}

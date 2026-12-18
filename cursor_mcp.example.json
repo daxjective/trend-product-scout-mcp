@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trend-product-scout": {
+      "command": "/home/user/dev/trend-product-scout-mcp/.venv/bin/python",
+      "args": ["/home/user/dev/trend-product-scout-mcp/src/server.py"]
+    }
+  }
+}
