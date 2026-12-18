@@ -253,30 +253,214 @@ trend-product-scout-mcp/
 
 ---
 
-## 7. 설치와 클라이언트 연결
+## 7. Claude Desktop(무료 플랜 포함) 연결 및 사용 가이드
+
+Claude Desktop은 무료 플랜에서도 로컬 MCP 서버를 붙일 수 있습니다. 이 저장소는 API 키도,
+가입도, 유료 서비스도 필요 없습니다(0원). 준비물은 Python 3.10 이상과 Claude Desktop(무료 플랜 OK)뿐입니다.
+Windows는 python.org 설치 시 `Add python.exe to PATH`를 체크하세요.
+
+### 1) 설치 (0원, API 키 불필요)
+
+**macOS / Linux**
 
 ```bash
+git clone https://github.com/daxjective/trend-product-scout-mcp.git
 cd trend-product-scout-mcp
-python -m venv .venv
-# Linux / macOS
-.venv/bin/pip install -r requirements.txt
-# Windows
-.venv\Scripts\pip install -r requirements.txt
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-`mcp>=2.0,<3` 하나만 설치하면 됩니다.
+**Windows(PowerShell)**
 
-**Claude Desktop (Windows)**: `claude_desktop_config.example.json` 내용을
-`%APPDATA%\Claude\claude_desktop_config.json` 의 `mcpServers`에 맞춰 붙입니다.
-**WSL2**: `claude_desktop_config.wsl.example.json` 처럼 `wsl.exe -e <python 경로> <server.py 경로>`.
-**VS Code**: `.vscode/mcp.json` 이 이미 들어 있습니다(워크스페이스 루트 기준 경로).
-**Cursor**: `cursor_mcp.example.json` 참고.
+```powershell
+cd C:\dev
+git clone https://github.com/daxjective/trend-product-scout-mcp.git
+cd trend-product-scout-mcp
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
 
-경로만 본인 환경에 맞게 바꾸면 되고, 추가 환경 변수는 없어도 됩니다.
+> 의존성은 `mcp>=2.0,<3` 하나뿐입니다. `data/snapshots/` 6종이 저장소에 포함되어 있어
+> 네트워크가 끊기거나 차단돼도 스냅샷으로 동작합니다.
+> 연결 전 자가 점검(권장): `python src/server.py --check`
+
+### 2) `claude_desktop_config.json` 경로
+
+Claude Desktop → **설정(Settings) → 개발자(Developer) → 설정 편집(Edit Config)**으로 열거나,
+아래 파일을 직접 편집합니다. *(버전에 따라 메뉴 이름이 다를 수 있습니다.)*
+
+| OS | 설정 파일 경로 |
+|---|---|
+| Windows | `%APPDATA%\Claude\claude_desktop_config.json` |
+| macOS | `~/Library/Application Support/Claude/claude_desktop_config.json` |
+
+### 3) 복붙 설정 예시
+
+`claude_desktop_config.example.json`(Windows) 내용 그대로입니다. 경로만 본인 환경에 맞게 바꾸세요.
+
+```json
+{
+  "mcpServers": {
+    "trend-product-scout": {
+      "command": "C:\\dev\\trend-product-scout-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\dev\\trend-product-scout-mcp\\src\\server.py"
+      ]
+    }
+  }
+}
+```
+
+macOS는 `.venv/bin/python`과 `/Users/<사용자>/dev/...` 경로로 바꿔 씁니다.
+
+```json
+{
+  "mcpServers": {
+    "trend-product-scout": {
+      "command": "/Users/<사용자>/dev/trend-product-scout-mcp/.venv/bin/python",
+      "args": [
+        "/Users/<사용자>/dev/trend-product-scout-mcp/src/server.py"
+      ]
+    }
+  }
+}
+```
+
+> 추가 환경 변수는 없어도 됩니다. 다른 MCP 서버를 이미 쓰고 있다면 `"mcpServers"` 안에
+> `"trend-product-scout"` 항목만 합치면 됩니다.
+> WSL2(Ubuntu) 안에서 돌릴 때는 `claude_desktop_config.wsl.example.json`처럼
+> `wsl.exe -e <python 경로> <server.py 경로>`를 씁니다.
+
+### 4) Claude Desktop 재시작 및 연결 확인
+
+Claude Desktop을 **작업 표시줄 트레이에서 완전히 종료(Quit)** 하거나 macOS에서 `Cmd+Q`로 끈 뒤 다시 실행합니다.
+대화창 입력줄의 도구(🔨) 아이콘을 누르면 `trend-product-scout` 서버와 툴 4종
+(`get_trending_keywords`, `get_popular_products`, `get_related_products`, `suggest_content_angles`)이 보이면
+연결 성공입니다. 연결이 안 되면 Claude Desktop 로그(`%APPDATA%\Claude\logs\mcp-server-*.log`, macOS `~/Library/Logs/Claude/`)와
+`python src/server.py --check` 출력을 먼저 확인하세요.
+
+### 5) 바로 물어볼 수 있는 실전 프롬프트 예시
+
+```
+1) "오늘 국내 검색 급상승 키워드 상위 10개를 관련 뉴스와 같이 보여줘. 스레드로 쓸 만한 것부터 골라 줘."
+2) "생필품(living) 인기 상품 상위 10개를 가격·할인율·평점·리뷰 수와 함께 표로 정리해 줘."
+3) "'토너'로 연관 검색어, 연관 상품, 관련 뉴스를 모아서 스레드 앵글 3개로 만들어 줘."
+4) "키워드 없이 오늘 급상승 키워드로 블로그 앵글 초안을 3개 써 줘."
+```
+
+LLM은 필요할 때 `get_trending_keywords` → `get_related_products` → `suggest_content_angles` 순서로
+툴을 스스로 호출하고, 응답의 `meta.origin`이 `live`인지 `cache`·`snapshot`인지 함께 알려 줍니다.
+
+### 6) 그 밖의 클라이언트 (VS Code · Cursor)
+
+- **VS Code**: `.vscode/mcp.json`이 이미 들어 있습니다(워크스페이스 루트 기준 경로).
+- **Cursor**: `cursor_mcp.example.json` 내용을 `~/.cursor/mcp.json`에 넣습니다.
 
 ---
 
-## 8. 실행 옵션과 환경 변수
+## 8. 2026-12-18 실측 실행 결과 예시
+
+2026-12-18 21:49 KST에 이 저장소에서 MCP stdio `tools/call`로 실제 실행한 응답입니다
+(실시간 조회, `SCOUT_OFFLINE` 미설정, 캐시를 비운 상태에서 시작). 같은 호출이라도 캐시가 남아 있으면
+`meta.origin`이 `cache`, 네트워크 실패 시 `snapshot`으로 바뀝니다. 값은 그 시각 기준입니다.
+
+| 툴 호출 | 응답 크기 | `meta.origin` | 요약 |
+|---|---:|---|---|
+| `get_trending_keywords(geo="KR", limit=5)` | 4,002자 | `live` | 급상승 5개, 키워드별 관련 뉴스 최대 3건 |
+| `get_popular_products(category="living", limit=5)` | 2,963자 | `live` | 오아시스마켓 생필품 인기순 상위 5개 |
+| `get_related_products(keyword="토너", limit=5)` | 8,197자 | `mixed` | 연관 검색어 15개, 연관 상품 5개, 관련 뉴스 5건, 검색 링크 4종 |
+| `suggest_content_angles(keyword="토너", channel="스레드", limit=3)` | 5,599자 | `cache` | 스레드 앵글 3개(직전 호출 캐시 재사용) |
+
+### 8-1. `get_trending_keywords(geo="KR", limit=5)`
+
+| 순위 | 키워드 | 추정 검색량 | 관련 뉴스 | 대표 기사 |
+|---|---|---|---|---|
+| 1 | `xsmb` | 500+ | 3 | Phân tích thống kê XSMB Thứ 7 Ngày 19/12/2026 ... (HomeUp) |
+| 2 | `평창군` | 500+ | 3 | '눈꽃 명소' 찾았다가‥폭설·강풍에 고립 속출 (MBC 뉴스) |
+| 3 | `김도현` | 200+ | 3 | 단독 김도현, '피라밋' 합류…'100일의 거짓말'·'문무' 이어 열일 행보 (YTN) |
+| 4 | `키키` | 100+ | 3 | 키키, '美 빌보드→英 NME' 글로벌 평단 호평 릴레이 (조선일보) |
+| 5 | `치지직` | 2000+ | 0 | 관련 뉴스 없음 |
+
+> `meta.origin: live` · `feed_title: Daily Search Trends` · `updated_at: 2026-12-18T20:30:00+09:00`.
+> 1위 `xsmb`는 그 시각 Google Trends KR 피드에 올라온 해외 검색어를 필터 없이 그대로 보여 준 것입니다.
+
+### 8-2. `get_popular_products(category="living", limit=5)`
+
+| 순위 | 상품 | 가격 | 정상가 | 할인율 | 평점 | 리뷰 |
+|---|---|---|---|---|---|---|
+| 1 | [신상특가] 기능성 탈모완화샴푸 연우랩 500ml | 26,320원 | 49,900원 | 47% | 5.0 | 43 |
+| 2 | [입점특가] 이탈리아 핸드메이드 웍 28cm (3.8L) (루체티 K360 시그니처) | 59,925원 | 190,000원 | 68% | 5.0 | 12 |
+| 3 | 몽뜨허브 진액페이스오일 30ml (1개입) | 31,920원 | 45,800원 | 30% | 4.9 | 12 |
+| 4 | [말콤] 손드베일 퍼퓸 핸드크림 20ml 3종_택1 | 5,520원 | 10,000원 | 44% | 4.8 | 19 |
+| 5 | 숨쉬는 무연마 스텐 김치통 직사각 3L | 19,680원 | 35,200원 | 44% | 5.0 | 18 |
+
+> `meta.origin: live` · `category_label: 생필품` · 출처: 오아시스마켓 생활/주방 카테고리(218) 인기순.
+
+### 8-3. `get_related_products(keyword="토너", limit=5)`
+
+**연관 검색어** (네이버 검색 자동완성 15개): `토너 뜻`, `토너패드`, `토너 사용법`, `토너잇지`, `토너 추천`,
+`독도토너`, `수분토너`, `토너조이`, `메디힐 토너패드`, `다이소 토너 추천`, `올리브영 토너 추천`,
+`px 토너 추천`, `약산성 토너 추천`, `올영 토너 추천`, `군마트 토너 추천`
+
+**연관 상품** (보유 카탈로그 매칭 상위 5개):
+
+| 순위 | 상품 | 브랜드 | 가격 | 할인율 | 평점 | 리뷰 | 카테고리 | 매칭 근거 |
+|---|---|---|---|---|---|---|---|---|
+| 10 | 아쿠아 오아시스 토너 | 에스네이처 | 18,600원 | 64% | 4.75 | 30,257 | 뷰티 | 이름에 '토너' 포함, 설명에 '토너' 포함 |
+| 14 | 다이브인 저분자 히알루론산 토너 | 토리든 | 19,900원 | 52% | 4.81 | 37,364 | 뷰티 | 이름에 '토너' 포함, 설명에 '토너' 포함 |
+| 20 | 몽뜨허브 진액토너패드 2pads x 10개 | - | 9,200원 | 41% | 5.0 | 6 | 생필품 | 이름에 '토너' 포함, 연관 검색어 '토너패드' 일치 |
+| 21 | 몽뜨허브 진액토너패드 70pads | - | 25,520원 | 28% | 5.0 | 54 | 생필품 | 이름에 '토너' 포함, 연관 검색어 '토너패드' 일치 |
+| 29 | [백옥광채토너] 잇퓨 하이드레이팅 나이아신 글로우 토너 300ml | - | 13,200원 | 45% | 4.9 | 54 | 생필품 | 이름에 '토너' 포함 |
+
+**관련 뉴스** (Google 뉴스 검색 RSS 상위 3건):
+
+1. 건양대, 군 장병용 ‘자가냉각 토너패드’로 2년 연속 학회 우수상 - 세종의소리
+2. 김정문알로에 수딩 토너 130ml + 에멀전 130ml + 큐어크림S 50ml, 1세트 - toss.im
+3. 11월 티몰 뷰티 트렌드 리포트⑦ 토너 시장 48% 성장…중국 브랜드 독주 속 K뷰티 부진 - 뷰티경제
+
+**검색 링크**: `naver_search`, `naver_shopping`, `google_trends`, `hwahae_search` 4종이 함께 반환됩니다.
+
+> `meta.origin: mixed` (자동완성·뉴스·카탈로그 4종은 `live`, 직전 호출에서 채운 생필품 카탈로그 1종은 `cache`).
+
+### 8-4. `suggest_content_angles(keyword="토너", channel="스레드", limit=3)`
+
+| # | 유형 | 제목 | 훅(첫 문장) |
+|---|---|---|---|
+| 1 | `search_terms` | '토너' 검색하다 같이 나오는 검색어 15개 | 토너 찾다가 자동완성에 '토너 뜻'이 떴습니다. 여기서 소재가 나옵니다. |
+| 2 | `ranking_pick` | 토너 관련 랭킹에서 먼저 볼 상품: 아쿠아 오아시스 토너 | 랭킹 상위에 '아쿠아 오아시스 토너'가 보입니다. 가격은 18,600원 · 64% 할인. |
+| 3 | `news_hook` | 오늘 뉴스가 '토너'를 말하는 이유 | 건양대, 군 장병용 ‘자가냉각 토너패드’로 2년 연속 학회 우수상 - 세종의소리 |
+
+실제 응답의 2번 앵글 전문:
+
+```json
+{
+  "id": 2,
+  "type": "ranking_pick",
+  "title": "토너 관련 랭킹에서 먼저 볼 상품: 아쿠아 오아시스 토너",
+  "hook": "랭킹 상위에 '아쿠아 오아시스 토너'가 보입니다. 가격은 18,600원 · 64% 할인.",
+  "outline": [
+    "1위 상품의 이름·가격·리뷰 수를 한 줄로 정리",
+    "리뷰 키워드(잘발리는, 각질제거잘되는, 끈적하지않은)로 장점과 아쉬운 점 나누기",
+    "비슷한 가격대 대안을 하나만 비교해 마무리"
+  ],
+  "format": "스레드",
+  "evidence": [
+    "10위 / 아쿠아 오아시스 토너 / 에스네이처 / 18,600원 / 64% 할인 / 평점 4.75 · 리뷰 30,257건",
+    "14위 / 다이브인 저분자 히알루론산 토너 / 토리든 / 19,900원 / 52% 할인 / 평점 4.81 · 리뷰 37,364건",
+    "20위 / 몽뜨허브 진액토너패드 2pads x 10개 / 9,200원 / 41% 할인 / 평점 5.0 · 리뷰 6건"
+  ],
+  "hashtags": ["#토너", "#에스네이처"]
+}
+```
+
+> `meta.origin: cache` (직전 `get_related_products` 호출이 채운 캐시 재사용). 오프라인에서는
+> `docs/sample_responses.json`의 스냅샷 결과(만두·뷰티 예시)로 같은 형식의 응답을 확인할 수 있습니다.
+
+---
+
+## 9. 실행 옵션과 환경 변수
 
 ```bash
 python src/server.py --check     # 연결 전 자가 점검: 오프라인 여부·스냅샷 개수·툴 목록
@@ -303,7 +487,7 @@ python src/server.py             # MCP stdio 서버 (클라이언트가 실행)
 
 ---
 
-## 9. 스냅샷 갱신
+## 10. 스냅샷 갱신
 
 스냅샷은 네트워크가 끊겼을 때 마지막으로 보여 줄 데이터입니다. 주기적으로 갱신해 두면 좋습니다.
 
@@ -316,7 +500,7 @@ python scripts/refresh_snapshots.py --offline-check  # 저장된 스냅샷 요�
 
 ---
 
-## 10. 테스트
+## 11. 테스트
 
 ```bash
 python tests/test_mcp.py           # stdio JSON-RPC 프로토콜·툴 19개 (오프라인 스냅샷)
@@ -342,7 +526,7 @@ venv를 쓰는 경우 `python` 대신 `.venv/bin/python`(Windows는 `.venv\Scrip
 
 ---
 
-## 11. 한계와 주의
+## 12. 한계와 주의
 
 - 공개 페이지를 읽는 **비공식 스크래퍼**입니다. 화해·YES24·오아시스마켓이 화면 구조를 바꾸면
   해당 파서를 고쳐야 하며, 그동안은 캐시·스냅샷으로 버팁니다.
@@ -351,10 +535,14 @@ venv를 쓰는 경우 `python` 대신 `.venv/bin/python`(Windows는 `.venv\Scrip
 - 로컬 개인용으로 적은 횟수의 요청만 보냅니다. 대량 수집·배포용으로 쓰지 마세요.
 - 네이버 자동완성·Google 뉴스 검색은 오프라인 폴백 스냅샷이 없어, 오프라인에서는 빈 목록과
   안내 문구(`meta.notice`)로 대체됩니다.
+- 연관 상품 매칭은 이름·설명·태그 부분 문자열 기반이라, 짧은 키워드는 무관한 상품에 걸릴 수 있습니다.
+  (2026-12-18 실측: `생수`가 책 제목 `인생수업`에 매칭)
+- Google Trends KR RSS에는 간헐적으로 해외 검색어가 섞여 올라옵니다.
+  (2026-12-18 21:49 실측 1위 `xsmb`)
 
 ---
 
-## 12. 이력서·포트폴리오 한 줄 요약
+## 13. 이력서·포트폴리오 한 줄 요약
 
 > API 키 없이 공개 RSS·공개 페이지·자동완성만으로 실시간 급상승 키워드, 카테고리별 인기 상품,
 > 연관 상품을 조회하고 콘텐츠 앵글까지 제안하는 로컬 MCP 서버(툴 4종). 캐시·스냅샷 3중 폴백과
